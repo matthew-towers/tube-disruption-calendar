@@ -3,31 +3,38 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:DLR disruption
 BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-24T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Sunday 24 January\, no service between Shadwell and Tower Gateway.
+DTEND:20270125T012900Z
+DTSTART:20270124T043000Z
+SUMMARY:DLR: Part Closure
+UID:8c62eb16-0fa4-4c02-8545-d7bd31c186c8@8c62.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-28T04:30:00&endDate=2027-03-01T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Sunday 28 February\, no service between Shadwell and Tower Gateway.
+DTEND:20270301T012900Z
+DTSTART:20270228T043000Z
+SUMMARY:DLR: Part Closure
+UID:1b5dfae2-c1dd-4338-a999-3784461acafc@1b5d.org
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Saturday 6 and Sunday 7 February\, no service between Custom House and Beckton.
 DTEND:20270208T012900Z
 DTSTART:20270206T043000Z
 SUMMARY:DLR: Part Closure
-UID:3b1c8b8e-29d2-4596-9d99-27def7b502b2@3b1c.org
+UID:00807e8e-b0f7-468a-b055-10440ec76028@0080.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-17T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Sunday 17 January\, no service between West India Quay\, Poplar and Stratford. Use local London Buses services.
 DTEND:20270118T012900Z
 DTSTART:20270117T043000Z
 SUMMARY:DLR: Part Closure
-UID:15abc3be-a61d-4539-95ea-aad18c0e8810@15ab.org
+UID:e3b8ffa9-16ed-480b-867b-89d7a5265e76@e3b8.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-24T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Sunday 24 January\, no service between Shadwell and Tower Gateway.
-DTEND:20270125T012900Z
-DTSTART:20270124T043000Z
-SUMMARY:DLR: Part Closure
-UID:e833995d-6408-4896-9f80-1ebe6b936f68@e833.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-26T04:30:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Christmas Day\, 25 December\, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable.
-DTEND:20261226T043000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Christmas Day\, 25 December\, no service throughout the network. Services resume on Boxing Day morning to a revised Sunday timetable.
+DTEND:20261225T235900Z
 DTSTART:20261225T013000Z
 SUMMARY:DLR: Planned Closure
-UID:75f79c62-8e63-4e35-8296-942cf56c97cc@75f7.org
+UID:5b3c64ac-f262-4401-93e0-41795f19c624@5b3c.org
 END:VEVENT
 END:VCALENDAR
