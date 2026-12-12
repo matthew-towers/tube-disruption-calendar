@@ -3,206 +3,213 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Elizabeth line disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-13T04:30:00&endDate=2026-12-14T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 13 December\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington. Acton Main Line\, Hanwell and West Ealing stations are CLOSED.
-DTEND:20261214T012900Z
-DTSTART:20261213T043000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:56df6f8e-4a96-4d10-a19c-8430eecb130e@56df.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Saturday 9 and Sunday 10 January\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Shenfield on Saturday\, and no service between Liverpool Street and Beaulieu Park / Billericay on Sunday
-DTEND:20270111T012900Z
-DTSTART:20270109T043000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:4e265713-b77d-4605-ae5a-c82b0a6cf23f@4e26.org
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-12T08:38:27&endDate=2026-12-13T01:29:00">Disruption map.</a>\n\nSevere delays between Paddington and Heathrow Airport / Reading while we fix a signal system failure. GOOD SERVICE on the rest of the line. 
+DTEND:20261213T012900Z
+DTSTART:20261212T083827Z
+SUMMARY:Elizabeth line: Severe Delays
+UID:ffb5deb2-c54f-4a04-b452-9e12a2bf6456@ffb5.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-03T04:30:00&endDate=2027-01-04T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 3 January\, no service between West Drayton and Reading. Use GWR services between Maidenhead and Reading. There will also be no GWR services between Paddington and Maidenhead\, with some long distance services diverted to/from Euston\, not serving Reading. Replacement buses operate.
 DTEND:20270104T012900Z
 DTSTART:20270103T043000Z
 SUMMARY:Elizabeth line: Part Closure
-UID:399e11d4-de8e-498c-a174-e1e6d831e821@399e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-10T21:00:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 10 January\, until 2100\, no service between West Drayton and Slough. Replacement bus service W2 operates between Hayes & Harlington and Slough via West Drayton and Langley (for Iver)
-DTEND:20270110T210000Z
-DTSTART:20270110T043000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:2beda135-6ada-4ed2-9620-3e4df2b2c8da@2bed.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2026-12-31T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 27 to Wednesday 30 December\, no service between Paddington and Heathrow (all terminals) / Reading. Use GWR services between Slough and Reading. There will also be no HEATHROW EXPRESS services\, or GWR services between Paddington and Slough / Greenford\, with some long distance services diverted to/from Euston not serving Reading. Use PICCADILLY LINE services between Central London and Heathrow\, and between Heathrow terminals. Replacement buses operate.
-DTEND:20261231T012900Z
-DTSTART:20261227T043000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:810b636a-b2ac-459c-94e7-9e0bbb442e1a@810b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T04:30:00&endDate=2027-02-14T07:40:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 14 February\, until 0740\, no service between Abbey Wood / Shenfield and Ealing Broadway. The limited services to/from Liverpool Street National Rail station will also not operate. There will also be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria. The last Sunday morning train at 0007 from Heathrow Terminal 5 terminates at Ealing Broadway.
-DTEND:20270214T074000Z
-DTSTART:20270214T043000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:6f583e84-6f7b-4196-9922-859bed61d39a@6f58.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-10T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Saturday 9 January\, a reduced service operates between Hayes & Harlington and Maidenhead. Two trains an hour serve West Drayton\, Langley\, Slough\, Burnham and Maidenhead.
-DTEND:20270110T012900Z
-DTSTART:20270109T043000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:45ca7312-9358-4cd6-89f9-41e120f30f7e@45ca.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-27T04:30:00">Disruption map.</a>\n\nELIZABETH LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 December\, no service throughout the network. Services resume on Sunday 27 December to a revised Sunday timetable.
-DTEND:20261227T043000Z
-DTSTART:20261225T013000Z
-SUMMARY:Elizabeth line: Planned Closure
-UID:04e65a11-3b58-4331-906f-ddc7b0fc3050@04e6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T07:40:00&endDate=2027-02-14T10:00:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 14 February\, between 0740 and 1000\, no service between Abbey Wood / Shenfield and Paddington. The limited services to/from Liverpool Street National Rail station will also not operate. There will also be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria. Trains to/from Paddington use the National Rail station.
-DTEND:20270214T100000Z
-DTSTART:20270214T074000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:82a1f272-cad2-43f7-af59-6f8d962f6a0a@82a1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-31T04:30:00&endDate=2027-01-03T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Thursday 31 December\, New Years Day 1 January and Saturday 2 January\, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford\, with some long distance services diverted to/from Euston\, not serving Reading. Replacement buses operate.
-DTEND:20270103T012900Z
-DTSTART:20261231T043000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:d4e6c24b-215a-4292-8d49-b47ccf461c8b@d4e6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-12T22:00:00&endDate=2027-01-13T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each evening\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington. After 2300\, trains will not call at Acton Main Line\, West Ealing and Hanwell.
-DTEND:20270113T012900Z
-DTSTART:20270112T220000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:0e9b0eac-8165-4e06-ba4e-a055529ceea9@0e9b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-21T07:40:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 21 February\, from 0740\, no service between Abbey Wood / Stratford and Paddington. Trains to/from Shenfield operate to/from Liverpool Street National Rail station\, not serving Whitechapel. Trains to/from Heathrow and Reading operate to/from Paddington National Rail station\, not serving Acton Main Line\, West Ealing or Hanwell.
-DTEND:20270222T012900Z
-DTSTART:20270221T074000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:f74f7439-6e92-454b-b1fe-dd293a24a6a7@f74f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-11T23:00:00&endDate=2027-01-11T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
-DTEND:20270111T235900Z
-DTSTART:20270111T230000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:baf59c1d-657c-4182-9433-b3dd808fba6e@baf5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-12T23:00:00&endDate=2027-01-12T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
-DTEND:20270112T235900Z
-DTSTART:20270112T230000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:74a7c540-9088-491f-bcae-43d4449e58c9@74a7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T10:00:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 14 February\, from 1000\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria
-DTEND:20270215T012900Z
-DTSTART:20270214T100000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:cb9a6e25-3d87-4ef8-bb7b-06e5911f4bfd@cb9a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-15T23:00:00&endDate=2026-12-15T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Tuesday 15 and Wednesday 16 December\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
-DTEND:20261215T235900Z
-DTSTART:20261215T230000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:6c2d435b-739f-4ce2-b14d-b6d63ea9fef3@6c2d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 31 January\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria
-DTEND:20270201T012900Z
-DTSTART:20270131T043000Z
-SUMMARY:Elizabeth line: Part Closure
-UID:0e575ec9-06d4-4c6b-92a1-472d8625fcab@0e57.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-28T00:05:00&endDate=2027-02-28T07:40:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 28 February\, until 0740\, no service between Paddington and Ealing Broadway. In addition\, the last Sunday morning train at 0007 from Heathrow Terminal 5 terminates at Ealing Broadway.
-DTEND:20270228T074000Z
-DTSTART:20270228T000500Z
-SUMMARY:Elizabeth line: Part Closure
-UID:2cac74a4-25cf-4bb0-8ab8-63e31d3b37bf@2cac.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 31 January\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington. Acton Main Line\, Hanwell and West Ealing stations are CLOSED.
-DTEND:20270201T012900Z
-DTSTART:20270131T043000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:ff690227-76ba-4ea8-8141-c17e9bc0aeb8@ff69.org
+UID:b09e7fe6-0372-4469-877e-70543d79d016@b09e.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-13T22:00:00&endDate=2027-01-14T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each evening\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington. After 2300\, trains will not call at Acton Main Line\, West Ealing and Hanwell.
 DTEND:20270114T012900Z
 DTSTART:20270113T220000Z
 SUMMARY:Elizabeth line: Reduced Service
-UID:c4cf3e34-0a4d-417b-8b45-ba58142b36b6@c4cf.org
+UID:b03bd2e0-1047-4fc2-b863-e7c0c57b791e@b03b.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-24T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 24 January\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Billericay.
-DTEND:20270125T012900Z
-DTSTART:20270124T043000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-31T04:30:00&endDate=2027-01-03T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Thursday 31 December\, New Years Day 1 January and Saturday 2 January\, no service between West Drayton and Reading. Use GWR services between Slough and Reading. There will also be no GWR services between Paddington and Slough / Greenford\, with some long distance services diverted to/from Euston\, not serving Reading. Replacement buses operate.
+DTEND:20270103T012900Z
+DTSTART:20261231T043000Z
 SUMMARY:Elizabeth line: Part Closure
-UID:2e265fdc-fd21-4cd1-8e8e-793064fb7f04@2e26.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-13T23:00:00&endDate=2027-01-13T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
-DTEND:20270113T235900Z
-DTSTART:20270113T230000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:abe6ae68-10b9-4b57-a055-f238cbe44fcb@abe6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T23:00:00&endDate=2026-12-16T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Tuesday 15 and Wednesday 16 December\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
-DTEND:20261216T235900Z
-DTSTART:20261216T230000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:1dde1bc1-4ca0-40c9-8955-c17e6e79dd35@1dde.org
+UID:995c3c35-552e-4a99-bd64-d7d12f9c5082@995c.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-21T00:05:00&endDate=2027-02-21T07:40:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 21 February\, until 0740\, no service between Abbey Wood / Stratford and Ealing Broadway. Trains to/from Shenfield operate to/from Liverpool Street National Rail station\, not serving Whitechapel. The last Sunday morning train at 0007 from Heathrow Terminal 5 terminates at Ealing Broadway.
 DTEND:20270221T074000Z
 DTSTART:20270221T000500Z
 SUMMARY:Elizabeth line: Part Closure
-UID:b064649f-66ef-49b2-86b4-7c02c2dd7a26@b064.org
+UID:78ea9048-41b3-4499-9a9b-be4efc652427@78ea.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-24T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 24 January\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Acton Main Line\, Hanwell\, Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve West Ealing and Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington.
-DTEND:20270125T012900Z
-DTSTART:20270124T043000Z
-SUMMARY:Elizabeth line: Reduced Service
-UID:aebb5733-3299-4872-a8c6-b8e45fc1c6eb@aebb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Saturday 16 and Sunday 17 January\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Shenfield on Saturday\, and no service between Liverpool Street and Beaulieu Park / Billericay on Sunday
-DTEND:20270118T012900Z
-DTSTART:20270116T043000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Saturday 9 and Sunday 10 January\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Shenfield on Saturday\, and no service between Liverpool Street and Beaulieu Park / Billericay on Sunday
+DTEND:20270111T012900Z
+DTSTART:20270109T043000Z
 SUMMARY:Elizabeth line: Part Closure
-UID:6cac4e8b-e75c-4e9f-b470-f9ca549bc62e@6cac.org
+UID:53d613f0-d6e7-4b48-ba4f-1bc526ce48b3@53d6.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T07:40:00&endDate=2027-02-14T10:00:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 14 February\, between 0740 and 1000\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead
-DTEND:20270214T100000Z
-DTSTART:20270214T074000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-15T23:00:00&endDate=2026-12-15T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Tuesday 15 and Wednesday 16 December\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
+DTEND:20261215T235900Z
+DTSTART:20261215T230000Z
 SUMMARY:Elizabeth line: Reduced Service
-UID:17a1f894-4657-4860-8166-0c6497306ecf@17a1.org
+UID:7b2af894-a0da-48b5-a376-3f45430f8228@7b2a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-12T23:00:00&endDate=2027-01-12T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
+DTEND:20270112T235900Z
+DTSTART:20270112T230000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:62db6a49-a458-408c-bded-97b33d81e470@62db.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 31 January\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria
+DTEND:20270201T012900Z
+DTSTART:20270131T043000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:49b15234-9274-4aa6-8149-0d09086b129f@49b1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-14T23:00:00&endDate=2027-01-14T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
 DTEND:20270114T235900Z
 DTSTART:20270114T230000Z
 SUMMARY:Elizabeth line: Reduced Service
-UID:de4d9447-c44e-4443-a66b-db201b57751c@de4d.org
+UID:bee68898-42d2-43f7-99ac-a0265bc326ec@bee6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-11T23:00:00&endDate=2027-01-11T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
+DTEND:20270111T235900Z
+DTSTART:20270111T230000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:2503bb9e-225a-4184-bb42-ec9ddc08da1b@2503.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 31 January\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington. Acton Main Line\, Hanwell and West Ealing stations are CLOSED.
+DTEND:20270201T012900Z
+DTSTART:20270131T043000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:1e5e7329-716d-47ea-9c06-8b93bd98294c@1e5e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-10T21:00:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 10 January\, until 2100\, no service between West Drayton and Slough. Replacement bus service W2 operates between Hayes & Harlington and Slough via West Drayton and Langley (for Iver)
+DTEND:20270110T210000Z
+DTSTART:20270110T043000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:f6f4cbeb-888e-4884-bd45-e431cba264b7@f6f4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-13T04:30:00&endDate=2026-12-14T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 13 December\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington. Acton Main Line\, Hanwell and West Ealing stations are CLOSED.
+DTEND:20261214T012900Z
+DTSTART:20261213T043000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:9e83c493-8ce6-44d3-9b9e-2e8efd7964cb@9e83.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-13T23:00:00&endDate=2027-01-13T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Monday 11\, Tuesday 12\, Wednesday 13 and Thursday 14 January\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
+DTEND:20270113T235900Z
+DTSTART:20270113T230000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:680a1fe0-eacf-4199-84ad-a067cfcae4e0@680a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T07:40:00&endDate=2027-02-14T10:00:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 14 February\, between 0740 and 1000\, no service between Abbey Wood / Shenfield and Paddington. The limited services to/from Liverpool Street National Rail station will also not operate. There will also be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria. Trains to/from Paddington use the National Rail station.
+DTEND:20270214T100000Z
+DTSTART:20270214T074000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:a5fea4bc-1bd3-4f2c-9de9-053f6c4f9e79@a5fe.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-10T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Saturday 9 January\, a reduced service operates between Hayes & Harlington and Maidenhead. Two trains an hour serve West Drayton\, Langley\, Slough\, Burnham and Maidenhead.
+DTEND:20270110T012900Z
+DTSTART:20270109T043000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:0d4f4081-ffad-48f3-bde9-2f8d3385a158@0d4f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-24T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 24 January\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Acton Main Line\, Hanwell\, Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve West Ealing and Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington.
+DTEND:20270125T012900Z
+DTSTART:20270124T043000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:0e11e72c-6212-4f8f-ab1b-2200605b73d9@0e11.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T04:30:00&endDate=2027-02-14T07:40:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 14 February\, until 0740\, no service between Abbey Wood / Shenfield and Ealing Broadway. The limited services to/from Liverpool Street National Rail station will also not operate. There will also be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria. The last Sunday morning train at 0007 from Heathrow Terminal 5 terminates at Ealing Broadway.
+DTEND:20270214T074000Z
+DTSTART:20270214T043000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:e567b469-5305-4fb8-b887-c6814dd6aa11@e567.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T07:40:00&endDate=2027-02-14T10:00:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 14 February\, between 0740 and 1000\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead
+DTEND:20270214T100000Z
+DTSTART:20270214T074000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:e4db9eda-6f8f-415f-a860-30743d51c9e7@e4db.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T10:00:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 14 February\, from 1000\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Southend Victoria
+DTEND:20270215T012900Z
+DTSTART:20270214T100000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:c22b7c66-04bf-4bd5-8e28-bc1ba5dd5a3c@c22b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-28T00:05:00&endDate=2027-02-28T07:40:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 28 February\, until 0740\, no service between Paddington and Ealing Broadway. In addition\, the last Sunday morning train at 0007 from Heathrow Terminal 5 terminates at Ealing Broadway.
+DTEND:20270228T074000Z
+DTSTART:20270228T000500Z
+SUMMARY:Elizabeth line: Part Closure
+UID:2d5158c1-f759-401e-a33d-2a5cefca9602@2d51.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-21T07:40:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 21 February\, from 0740\, no service between Abbey Wood / Stratford and Paddington. Trains to/from Shenfield operate to/from Liverpool Street National Rail station\, not serving Whitechapel. Trains to/from Heathrow and Reading operate to/from Paddington National Rail station\, not serving Acton Main Line\, West Ealing or Hanwell.
+DTEND:20270222T012900Z
+DTSTART:20270221T074000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:b60ea110-f1ae-4d4f-b082-faf362546561@b60e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-24T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 24 January\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Beaulieu Park / Billericay.
+DTEND:20270125T012900Z
+DTSTART:20270124T043000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:52ac8e76-d147-4d33-b72c-2c248bb5e4b7@52ac.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2026-12-31T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Sunday 27 to Wednesday 30 December\, no service between Paddington and Heathrow (all terminals) / Reading. Use GWR services between Slough and Reading. There will also be no HEATHROW EXPRESS services\, or GWR services between Paddington and Slough / Greenford\, with some long distance services diverted to/from Euston not serving Reading. Use PICCADILLY LINE services between Central London and Heathrow\, and between Heathrow terminals. Replacement buses operate.
+DTEND:20261231T012900Z
+DTSTART:20261227T043000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:5a1b6573-dd31-4249-9e7c-1e5d15401920@5a1b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Saturday 16 and Sunday 17 January\, no service between Whitechapel and Shenfield. The limited services to/from Liverpool Street National Rail Station will also not operate. There will be no GREATER ANGLIA service between Liverpool Street and Shenfield on Saturday\, and no service between Liverpool Street and Beaulieu Park / Billericay on Sunday
+DTEND:20270118T012900Z
+DTSTART:20270116T043000Z
+SUMMARY:Elizabeth line: Part Closure
+UID:1e015410-d2aa-4403-9a69-4e860995c1af@1e01.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T23:00:00&endDate=2026-12-16T23:59:00">Disruption map.</a>\n\nELIZABETH LINE: Tuesday 15 and Wednesday 16 December\, the 2217 Abbey Wood to Reading train will terminate at Maidenhead. Customers travelling to Twyford and Reading should change at Maidenhead to the 2338 GWR service to Twyford and Reading. At Maidenhead\, connecting westbound GWR trains to Twyford and Reading use Platform 1. For step-free interchange from platform 3 to platform 1\, please use the lift to the main entrance\, and then continue at street level under the railway bridge and up Shoppenhangers Road to the car park. Please ask staff to open the gate to platform 1\, and allow extra time for your journey. The 2317 Reading to Paddington train is revised to start at Maidenhead at 2333\, a later GWR service operates at 2350 from Reading to Paddington calling at Twyford\, Reading and Slough
+DTEND:20261216T235900Z
+DTSTART:20261216T230000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:dd8943b0-cf1e-49ba-ad75-7d09395fe677@dd89.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-12T22:00:00&endDate=2027-01-13T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: Tuesday 12 and Wednesday 13 January\, after 2200 each evening\, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4\, West Drayton\, Langley\, Slough\, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway\, Southall and Hayes & Harlington. After 2300\, trains will not call at Acton Main Line\, West Ealing and Hanwell.
+DTEND:20270113T012900Z
+DTSTART:20270112T220000Z
+SUMMARY:Elizabeth line: Reduced Service
+UID:5558edce-3d0b-4a04-ad39-6251f90c9ce2@5558.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-27T04:30:00">Disruption map.</a>\n\nELIZABETH LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 December\, no service throughout the network. Services resume on Sunday 27 December to a revised Sunday timetable.
+DTEND:20261227T043000Z
+DTSTART:20261225T013000Z
+SUMMARY:Elizabeth line: Planned Closure
+UID:520c413f-1d22-465e-b9b8-f15ab86b2c83@520c.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2027-01-04T01:29:00">Disruption map.</a>\n\nELIZABETH LINE: From Sunday 27 December until Sunday 3 January\, no service between Stratford and Romford. The limited services to/from Liverpool Street National Rail station will also not operate. There will also be no GREATER ANGLIA services between Liverpool Street and Shenfield. Replacement bus service C operates between Stratford City Bus Station (for Stratford and Maryland) and Romford via Forest Gate (Romford Road)\, Manor Park (Romford Road)\, Ilford\, Seven Kings\, Goodmayes (High Road) and Chadwell Heath (Wangey Road). GREATER ANGLIA also operate connecting non-stop replacement bus services between Newbury Park (for Central line) and Shenfield / Ingatestone.
 DTEND:20270104T012900Z
 DTSTART:20261227T043000Z
 SUMMARY:Elizabeth line: Part Closure
-UID:b7f8dadb-7f43-4f2e-9000-07cb75d99cc3@b7f8.org
+UID:a999753f-365b-45cb-9298-ca3db0663263@a999.org
 END:VEVENT
 END:VCALENDAR
