@@ -3,178 +3,171 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Lioness line disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T23:45:00&endDate=2027-01-27T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25\, Tuesday 26\, Wednesday 27 and Thursday 28 January\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
-DTEND:20270127T012900Z
-DTSTART:20270126T234500Z
-SUMMARY:Lioness line: Reduced Service
-UID:4abd5bb7-1059-4e8c-8964-7e9cf03941ef@4abd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-28T05:25:00&endDate=2027-01-28T06:00:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 26\, Wednesday 27\, Thursday 28 and Friday 29 January\, the 0529 train from Watford Junction to Euston will start from Willesden Junction at 0604
-DTEND:20270128T060000Z
-DTSTART:20270128T052500Z
-SUMMARY:Lioness line: Reduced Service
-UID:05e467fc-e927-4ecd-add6-1b055415cc24@05e4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-27T05:25:00&endDate=2027-01-27T06:00:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 26\, Wednesday 27\, Thursday 28 and Friday 29 January\, the 0529 train from Watford Junction to Euston will start from Willesden Junction at 0604
-DTEND:20270127T060000Z
-DTSTART:20270127T052500Z
-SUMMARY:Lioness line: Reduced Service
-UID:26188be9-00ec-43fe-a05d-5a5299870989@2618.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T23:45:00&endDate=2026-12-17T00:30:00">Disruption map.</a>\n\nLIONESS LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
-DTEND:20261217T003000Z
-DTSTART:20261216T234500Z
-SUMMARY:Lioness line: Reduced Service
-UID:657b0a05-6890-4689-ae4c-ce170fe09366@657b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-15T05:25:00&endDate=2026-12-15T05:45:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, the 0529 train from Watford Junction to Euston will start from Harrow & Wealdstone at 0546
-DTEND:20261215T054500Z
-DTSTART:20261215T052500Z
-SUMMARY:Lioness line: Reduced Service
-UID:b16fe2ab-3da0-4c1a-bd4d-380834960355@b16f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-18T05:25:00&endDate=2026-12-18T05:45:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, the 0529 train from Watford Junction to Euston will start from Harrow & Wealdstone at 0546
-DTEND:20261218T054500Z
-DTSTART:20261218T052500Z
-SUMMARY:Lioness line: Reduced Service
-UID:56d53522-4383-45e0-98fe-dbe0794005d3@56d5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T23:45:00&endDate=2026-12-18T00:30:00">Disruption map.</a>\n\nLIONESS LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
-DTEND:20261218T003000Z
-DTSTART:20261217T234500Z
-SUMMARY:Lioness line: Reduced Service
-UID:b5a1039d-cd9b-489e-983a-455af5a9d665@b5a1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T06:45:00&endDate=2026-12-27T10:36:00">Disruption map.</a>\n\nLIONESS LINE: Sunday 27 December\, the 0645 first train from Euston to Watford Junction will start from Willesden Junction at 0700. Customers from Euston and intermediate stations should use the Bakerloo line. The 1000 train from Watford Junction to Euston will start from Willesden Junction at 1034
-DTEND:20261227T103600Z
-DTSTART:20261227T064500Z
-SUMMARY:Lioness line: Part Closure
-UID:5e9a10d5-da5f-4e72-97e8-d416a09acdf7@5e9a.org
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-27T04:30:00">Disruption map.</a>\n\nLIONESS LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 December\, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable. On Boxing Day\, use BAKERLOO LINE services between Queens Park and Harrow & Wealdstone.
+DTEND:20261227T043000Z
+DTSTART:20261225T013000Z
+SUMMARY:Lioness line: Planned Closure
+UID:2abdc790-e5ea-4ec2-a3fb-fec119a732c5@2abd.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:30:00&endDate=2027-01-31T12:00:00">Disruption map.</a>\n\nLIONESS LINE: Sunday 31 January\, before 1200 and after 2030\, no service between Kilburn High Road and Euston. Please use local London Buses services. First through trains: Watford Junction to Euston 1130\; Euston to Watford Junction 1215\; Watford Junction to Euston 1130. Last through trains: Watford Junction to Euston 2015\, Euston to Watford Junction 2057
 DTEND:20270131T120000Z
 DTSTART:20270131T043000Z
 SUMMARY:Lioness line: Part Closure
-UID:0d5a2839-cf44-445c-922c-837d3f74a41c@0d5a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T05:25:00&endDate=2027-01-26T06:00:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 26\, Wednesday 27\, Thursday 28 and Friday 29 January\, the 0529 train from Watford Junction to Euston will start from Willesden Junction at 0604
-DTEND:20270126T060000Z
-DTSTART:20270126T052500Z
-SUMMARY:Lioness line: Reduced Service
-UID:addbebe8-fc7d-4344-bcf0-86491925375e@addb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T06:30:00&endDate=2027-01-16T21:15:00">Disruption map.</a>\n\nLIONESS LINE: Saturday 16 January\, between 0630 and 2115\, and on Sunday 17 January\, between 1130 and 2115\, a reduced service operates between Kilburn High Road and Euston. During these times\, trains departing Watford Junction at 30 minutes past each hour terminate at Kilburn High Road\, and trains departing Euston at 15 minutes past each hour are revised to start at Kilburn High Road\, seven minutes later.
-DTEND:20270116T211500Z
-DTSTART:20270116T063000Z
-SUMMARY:Lioness line: Reduced Service
-UID:fb14f97f-a8e8-4571-b752-ade33113ade4@fb14.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-15T23:45:00&endDate=2026-12-16T00:30:00">Disruption map.</a>\n\nLIONESS LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
-DTEND:20261216T003000Z
-DTSTART:20261215T234500Z
-SUMMARY:Lioness line: Reduced Service
-UID:d7da7609-51d3-47e5-ba1a-052c4ef31b17@d7da.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-17T11:30:00&endDate=2027-01-17T21:15:00">Disruption map.</a>\n\nLIONESS LINE: Saturday 16 January\, between 0630 and 2115\, and on Sunday 17 January\, between 1130 and 2115\, a reduced service operates between Kilburn High Road and Euston. During these times\, trains departing Watford Junction at 30 minutes past each hour terminate at Kilburn High Road\, and trains departing Euston at 15 minutes past each hour are revised to start at Kilburn High Road\, seven minutes later.
-DTEND:20270117T211500Z
-DTSTART:20270117T113000Z
-SUMMARY:Lioness line: Reduced Service
-UID:a5522ce6-3363-4f9a-97b1-15a010d0f0e1@a552.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T05:25:00&endDate=2026-12-16T05:45:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, the 0529 train from Watford Junction to Euston will start from Harrow & Wealdstone at 0546
-DTEND:20261216T054500Z
-DTSTART:20261216T052500Z
-SUMMARY:Lioness line: Reduced Service
-UID:05d4f713-10aa-406f-9cbc-126839842e98@05d4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-28T23:45:00&endDate=2027-01-29T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25\, Tuesday 26\, Wednesday 27 and Thursday 28 January\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
-DTEND:20270129T012900Z
-DTSTART:20270128T234500Z
-SUMMARY:Lioness line: Reduced Service
-UID:ee9387a5-f070-46b1-9f93-e1fe03a3e36f@ee93.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-27T04:30:00">Disruption map.</a>\n\nLIONESS LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 December\, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable. On Boxing Day\, use BAKERLOO LINE services between Queens Park and Harrow & Wealdstone.
-DTEND:20261227T043000Z
-DTSTART:20261225T013000Z
-SUMMARY:Lioness line: Planned Closure
-UID:cb65ed96-38aa-4ebb-88fc-f35b85980aa9@cb65.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-25T06:00:00&endDate=2027-01-25T06:35:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25 January\, the 0600 train from Watford Junction to Euston will start from Willesden Junction at 0633
-DTEND:20270125T063500Z
-DTSTART:20270125T060000Z
-SUMMARY:Lioness line: Reduced Service
-UID:acf10bf1-9046-4a86-a7d8-5e1de113f787@acf1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T20:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Sunday 31 January\, before 1200 and after 2030\, no service between Kilburn High Road and Euston. Please use local London Buses services. First through trains: Watford Junction to Euston 1130\; Euston to Watford Junction 1215\; Watford Junction to Euston 1130. Last through trains: Watford Junction to Euston 2015\, Euston to Watford Junction 2057
-DTEND:20270201T012900Z
-DTSTART:20270131T203000Z
-SUMMARY:Lioness line: Part Closure
-UID:4b7d3e85-7916-4972-a144-6eaaf524c2bb@4b7d.org
+UID:ea9874dd-07e8-4a9e-8cca-6977fd44f84a@ea98.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-27T23:45:00&endDate=2027-01-28T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25\, Tuesday 26\, Wednesday 27 and Thursday 28 January\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
 DTEND:20270128T012900Z
 DTSTART:20270127T234500Z
 SUMMARY:Lioness line: Reduced Service
-UID:4d3e66fb-e612-4c75-b348-48f410bf8e3c@4d3e.org
+UID:18be9d34-d77e-4a4d-856a-7c872c272cc6@18be.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-14T09:16:47&endDate=2026-12-15T01:29:00">Disruption map.</a>\n\nLioness Line: Severe delays due to an earlier person ill on a train at South Hampstead. Tickets are being accepted on London Underground via any reasonable route. 
-DTEND:20261215T012900Z
-DTSTART:20261214T091647Z
-SUMMARY:Lioness line: Severe Delays
-UID:61d8186b-a9c9-4645-b96d-1658300ff5d8@61d8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-23T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Saturday 23 and Sunday 24 January\, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. LONDON NORTH WESTERN RAILWAY trains continue to serve Euston\, Harrow & Wealdstone\, Bushey and Watford Junction and SOUTHERN trains continue to serve Wembley Central\, Harrow & Wealdstone and Watford Junction. Special bus services operate.
-DTEND:20270125T012900Z
-DTSTART:20270123T043000Z
-SUMMARY:Lioness line: Planned Closure
-UID:4caadcfa-ccc6-451e-aaf0-c1ea6cefd061@4caa.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-25T23:45:00&endDate=2027-01-26T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25\, Tuesday 26\, Wednesday 27 and Thursday 28 January\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
-DTEND:20270126T012900Z
-DTSTART:20270125T234500Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T23:45:00&endDate=2026-12-18T00:30:00">Disruption map.</a>\n\nLIONESS LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
+DTEND:20261218T003000Z
+DTSTART:20261217T234500Z
 SUMMARY:Lioness line: Reduced Service
-UID:5805be39-74d1-4584-8bb5-3978f2937462@5805.org
+UID:3ef32fa9-9641-4c9e-b9c2-3b0f067395da@3ef3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-28T05:25:00&endDate=2027-01-28T06:00:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 26\, Wednesday 27\, Thursday 28 and Friday 29 January\, the 0529 train from Watford Junction to Euston will start from Willesden Junction at 0604
+DTEND:20270128T060000Z
+DTSTART:20270128T052500Z
+SUMMARY:Lioness line: Reduced Service
+UID:1d9a6ee8-8415-46e6-b6c1-92c6a1653559@1d9a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T06:30:00&endDate=2027-01-16T21:15:00">Disruption map.</a>\n\nLIONESS LINE: Saturday 16 January\, between 0630 and 2115\, and on Sunday 17 January\, between 1130 and 2115\, a reduced service operates between Kilburn High Road and Euston. During these times\, trains departing Watford Junction at 30 minutes past each hour terminate at Kilburn High Road\, and trains departing Euston at 15 minutes past each hour are revised to start at Kilburn High Road\, seven minutes later.
+DTEND:20270116T211500Z
+DTSTART:20270116T063000Z
+SUMMARY:Lioness line: Reduced Service
+UID:848778bd-32b4-457b-bb46-9783d4c42b04@8487.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T05:25:00&endDate=2026-12-17T05:45:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, the 0529 train from Watford Junction to Euston will start from Harrow & Wealdstone at 0546
 DTEND:20261217T054500Z
 DTSTART:20261217T052500Z
 SUMMARY:Lioness line: Reduced Service
-UID:c6297943-a60a-4d0c-a03b-477cc3d222e5@c629.org
+UID:6b1eeb5b-2451-4eea-81ba-df627f4534ff@6b1e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-15T05:25:00&endDate=2026-12-15T05:45:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, the 0529 train from Watford Junction to Euston will start from Harrow & Wealdstone at 0546
+DTEND:20261215T054500Z
+DTSTART:20261215T052500Z
+SUMMARY:Lioness line: Reduced Service
+UID:e372d3a8-8a96-4c80-b304-96464db14736@e372.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T23:45:00&endDate=2026-12-17T00:30:00">Disruption map.</a>\n\nLIONESS LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
+DTEND:20261217T003000Z
+DTSTART:20261216T234500Z
+SUMMARY:Lioness line: Reduced Service
+UID:70c3f5ea-6721-4cf7-a5ca-0875f2e8e55e@70c3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-15T23:45:00&endDate=2026-12-16T00:30:00">Disruption map.</a>\n\nLIONESS LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
+DTEND:20261216T003000Z
+DTSTART:20261215T234500Z
+SUMMARY:Lioness line: Reduced Service
+UID:190c268b-3c20-4290-86e1-2508f8eabd3a@190c.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-14T23:45:00&endDate=2026-12-15T00:30:00">Disruption map.</a>\n\nLIONESS LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
 DTEND:20261215T003000Z
 DTSTART:20261214T234500Z
 SUMMARY:Lioness line: Reduced Service
-UID:5d808c37-885c-4a36-82c7-9e874f840aff@5d80.org
+UID:aeea70bf-9b51-4b36-a21c-cc39ac4d74c5@aeea.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T23:45:00&endDate=2027-01-27T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25\, Tuesday 26\, Wednesday 27 and Thursday 28 January\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
+DTEND:20270127T012900Z
+DTSTART:20270126T234500Z
+SUMMARY:Lioness line: Reduced Service
+UID:6a64afd6-3c58-4f67-857e-6db2e8ab2004@6a64.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-25T23:45:00&endDate=2027-01-26T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25\, Tuesday 26\, Wednesday 27 and Thursday 28 January\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
+DTEND:20270126T012900Z
+DTSTART:20270125T234500Z
+SUMMARY:Lioness line: Reduced Service
+UID:417c8d6c-3d24-4fe1-840d-f6dd9ac98077@417c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-17T11:30:00&endDate=2027-01-17T21:15:00">Disruption map.</a>\n\nLIONESS LINE: Saturday 16 January\, between 0630 and 2115\, and on Sunday 17 January\, between 1130 and 2115\, a reduced service operates between Kilburn High Road and Euston. During these times\, trains departing Watford Junction at 30 minutes past each hour terminate at Kilburn High Road\, and trains departing Euston at 15 minutes past each hour are revised to start at Kilburn High Road\, seven minutes later.
+DTEND:20270117T211500Z
+DTSTART:20270117T113000Z
+SUMMARY:Lioness line: Reduced Service
+UID:ddb3db09-43e6-42e9-b2be-d48269657b37@ddb3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T05:25:00&endDate=2027-01-26T06:00:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 26\, Wednesday 27\, Thursday 28 and Friday 29 January\, the 0529 train from Watford Junction to Euston will start from Willesden Junction at 0604
+DTEND:20270126T060000Z
+DTSTART:20270126T052500Z
+SUMMARY:Lioness line: Reduced Service
+UID:fb02d8cb-7989-4783-a9fa-ade762eac799@fb02.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-28T23:45:00&endDate=2027-01-29T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25\, Tuesday 26\, Wednesday 27 and Thursday 28 January\, the 2345 train from Euston to Watford Junction will terminate at Willesden Junction at 2359
+DTEND:20270129T012900Z
+DTSTART:20270128T234500Z
+SUMMARY:Lioness line: Reduced Service
+UID:9fa2f552-e186-43b0-9735-a9e27da612f8@9fa2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-27T05:25:00&endDate=2027-01-27T06:00:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 26\, Wednesday 27\, Thursday 28 and Friday 29 January\, the 0529 train from Watford Junction to Euston will start from Willesden Junction at 0604
+DTEND:20270127T060000Z
+DTSTART:20270127T052500Z
+SUMMARY:Lioness line: Reduced Service
+UID:77cbf038-478a-4b4c-852e-d92503e81705@77cb.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-29T05:25:00&endDate=2027-01-29T06:00:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 26\, Wednesday 27\, Thursday 28 and Friday 29 January\, the 0529 train from Watford Junction to Euston will start from Willesden Junction at 0604
 DTEND:20270129T060000Z
 DTSTART:20270129T052500Z
 SUMMARY:Lioness line: Reduced Service
-UID:81e02449-b26b-461b-86cc-0dee8a4542ec@81e0.org
+UID:d00d5b46-9f3c-401d-ba58-e7034e3d55b2@d00d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-18T05:25:00&endDate=2026-12-18T05:45:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, the 0529 train from Watford Junction to Euston will start from Harrow & Wealdstone at 0546
+DTEND:20261218T054500Z
+DTSTART:20261218T052500Z
+SUMMARY:Lioness line: Reduced Service
+UID:0b3eb98a-f2f2-4797-946a-5dd2bf463665@0b3e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-23T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Saturday 23 and Sunday 24 January\, no service between Euston and Watford Junction. There will also be no BAKERLOO LINE service between Queens Park and Harrow & Wealdstone. LONDON NORTH WESTERN RAILWAY trains continue to serve Euston\, Harrow & Wealdstone\, Bushey and Watford Junction and SOUTHERN trains continue to serve Wembley Central\, Harrow & Wealdstone and Watford Junction. Special bus services operate.
+DTEND:20270125T012900Z
+DTSTART:20270123T043000Z
+SUMMARY:Lioness line: Planned Closure
+UID:c47f97f3-1531-4752-add9-d5604f824a8d@c47f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-25T06:00:00&endDate=2027-01-25T06:35:00">Disruption map.</a>\n\nLIONESS LINE: Monday 25 January\, the 0600 train from Watford Junction to Euston will start from Willesden Junction at 0633
+DTEND:20270125T063500Z
+DTSTART:20270125T060000Z
+SUMMARY:Lioness line: Reduced Service
+UID:756d7b72-11e4-4e8a-a0c8-b9d61ce98117@756d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T20:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nLIONESS LINE: Sunday 31 January\, before 1200 and after 2030\, no service between Kilburn High Road and Euston. Please use local London Buses services. First through trains: Watford Junction to Euston 1130\; Euston to Watford Junction 1215\; Watford Junction to Euston 1130. Last through trains: Watford Junction to Euston 2015\, Euston to Watford Junction 2057
+DTEND:20270201T012900Z
+DTSTART:20270131T203000Z
+SUMMARY:Lioness line: Part Closure
+UID:28cd985f-1ff5-4ead-8dd1-838c65a60dd3@28cd.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T05:25:00&endDate=2026-12-16T05:45:00">Disruption map.</a>\n\nLIONESS LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, the 0529 train from Watford Junction to Euston will start from Harrow & Wealdstone at 0546
+DTEND:20261216T054500Z
+DTSTART:20261216T052500Z
+SUMMARY:Lioness line: Reduced Service
+UID:57e1a96a-d063-4582-9d8b-00be31ef3981@57e1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T06:45:00&endDate=2026-12-27T10:36:00">Disruption map.</a>\n\nLIONESS LINE: Sunday 27 December\, the 0645 first train from Euston to Watford Junction will start from Willesden Junction at 0700. Customers from Euston and intermediate stations should use the Bakerloo line. The 1000 train from Watford Junction to Euston will start from Willesden Junction at 1034
+DTEND:20261227T103600Z
+DTSTART:20261227T064500Z
+SUMMARY:Lioness line: Part Closure
+UID:e9c3b3fa-88ae-4e30-b30b-5a718c80d4c5@e9c3.org
 END:VEVENT
 END:VCALENDAR
