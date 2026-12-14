@@ -3,157 +3,143 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Windrush line disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-27T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Boxing Day\, 26 December\, no service between Surrey Quays and Battersea Park / Clapham Junction / New Cross.
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-27T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Boxing Day\, 26 December\, no service between Sydenham and Crystal Palace.
 DTEND:20261227T012900Z
 DTSTART:20261226T043000Z
 SUMMARY:Windrush line: Part Closure
-UID:6142ebb0-f996-449c-aa3e-9e7f1045c9f2@6142.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T04:30:00&endDate=2027-02-07T08:00:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 7 February\, until 0800\, no service between Sydenham and West Croydon. Customers should use local buses or trams via any reasonable route. First Trains: New Cross Gate to West Croydon 0747\; West Croydon to New Cross Gate 0818. In addition\, SOUTHERN trains between London Bridge and Caterham will not call at Norwood Junction at this time.
-DTEND:20270207T080000Z
-DTSTART:20270207T043000Z
-SUMMARY:Windrush line: Part Closure
-UID:7da914cb-cbc7-49b4-86be-944157137a19@7da9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T22:00:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 7 February\, from 2200\, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53\, 177 or 453.
-DTEND:20270208T012900Z
-DTSTART:20270207T220000Z
-SUMMARY:Windrush line: Part Closure
-UID:7bb4b053-2644-4325-ad7f-c8107e6d299d@7bb4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2026-12-27T08:15:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 27 December\, the 0729 and 07:59 first trains from Clapham Junction to Dalston Junction will not run. Customers should use the 0744 departure from Clapham Junction to Highbury & Islington\, this replaces the 0747 Battersea Park to Highbury & Islington train
-DTEND:20261227T081500Z
-DTSTART:20261227T043000Z
-SUMMARY:Windrush line: Reduced Service
-UID:55e53443-feee-4b5e-b6d0-242fdd90b995@55e5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-13T22:00:00&endDate=2026-12-14T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 13 December\, from 2200\, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53\, 177 or 453.
-DTEND:20261214T012900Z
-DTSTART:20261213T220000Z
-SUMMARY:Windrush line: Part Closure
-UID:09d7a905-f3a7-4268-81a6-abf63298cdfb@09d7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-13T22:15:00&endDate=2026-12-14T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 13 December\, after 2215\, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively\, use local bus route 30 between Highbury & Islington\, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219\; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)
-DTEND:20261214T012900Z
-DTSTART:20261213T221500Z
-SUMMARY:Windrush line: Part Closure
-UID:3700726c-2cf9-4353-9a98-e88528de1dd2@3700.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T22:15:00&endDate=2027-02-24T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 22\, Tuesday 23\, Wednesday 24 and Thursday 25 February\, after 2215 each evening\, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction)\, and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147\; West Croydon to Highbury & Islington 2246
-DTEND:20270224T012900Z
-DTSTART:20270223T221500Z
-SUMMARY:Windrush line: Part Closure
-UID:03da8545-3037-4ea9-9b91-a08bd7695e4a@03da.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T04:30:00&endDate=2027-02-14T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Saturday 13 February\, no service between Surrey Quays and Battersea Park / Clapham Junction. Use SOUTHERN connections between Clapham Junction and Battersea Park. Replacement bus service M operates between Canada Water and Clapham Junction via Surrey Quays\, Queens Road Peckham\, Peckham Rye\, Denmark Hill\, Clapham High Street and Wandsworth Road.
-DTEND:20270214T012900Z
-DTSTART:20270213T043000Z
-SUMMARY:Windrush line: Part Closure
-UID:2849849f-583e-422c-8c43-4f399d019045@2849.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 10 January\, no service between Sydenham and Crystal Palace. Please use London Buses connections between Anerley and Crystal Palace.
-DTEND:20270111T012900Z
-DTSTART:20270110T043000Z
-SUMMARY:Windrush line: Part Closure
-UID:e2537a1b-3194-4274-a7ac-ff106e29c742@e253.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-31T20:45:00&endDate=2027-01-01T10:30:00">Disruption map.</a>\n\nWINDRUSH LINE: From 2045 Thursday 31 December until 1030 New Years Day 1 January\, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53\, 177 or 453.
-DTEND:20270101T103000Z
-DTSTART:20261231T204500Z
-SUMMARY:Windrush line: Part Closure
-UID:37eb37ac-9446-4ade-b2d9-360863326d4f@37eb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-19T23:30:00&endDate=2027-01-20T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 18\, Tuesday 19 and Wednesday 20 January\, after 2330 each evening\, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Crystal Palace\, Gipsy Hill\, West Norwood\, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359\, calling at all stations to London Bridge via New Cross Gate. Alternatively\, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run
-DTEND:20270120T012900Z
-DTSTART:20270119T233000Z
-SUMMARY:Windrush line: Part Closure
-UID:fd0a3f7e-271e-48ef-ac4f-710b717381c6@fd0a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-20T23:30:00&endDate=2027-01-21T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 18\, Tuesday 19 and Wednesday 20 January\, after 2330 each evening\, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Crystal Palace\, Gipsy Hill\, West Norwood\, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359\, calling at all stations to London Bridge via New Cross Gate. Alternatively\, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run
-DTEND:20270121T012900Z
-DTSTART:20270120T233000Z
-SUMMARY:Windrush line: Part Closure
-UID:ed69f80c-415d-44e5-bb17-41c61d5f4c1e@ed69.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2026-12-28T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 27 December\, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53\, 177 or 453.
-DTEND:20261228T012900Z
-DTSTART:20261227T043000Z
-SUMMARY:Windrush line: Part Closure
-UID:bf54b5d2-ccfb-422d-923d-1ba404d5f97f@bf54.org
+UID:0775d68a-d639-4045-88c8-c8ce888082bf@0775.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 31 January\, no service between Wandsworth Road and Clapham Junction. Trains are diverted to/from Battersea Park for connecting SOUTHERN services to/from Clapham Junction.
 DTEND:20270201T012900Z
 DTSTART:20270131T043000Z
 SUMMARY:Windrush line: Part Closure
-UID:cb27ccef-32cc-4298-9697-8bf4a4451371@cb27.org
+UID:2525f925-6b9f-4dcf-9017-e7c1fa60bf38@2525.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T22:15:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 7 February\, after 2215\, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively\, use local bus route 30 between Highbury & Islington\, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219\; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)
-DTEND:20270208T012900Z
-DTSTART:20270207T221500Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-19T23:30:00&endDate=2027-01-20T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 18\, Tuesday 19 and Wednesday 20 January\, after 2330 each evening\, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Crystal Palace\, Gipsy Hill\, West Norwood\, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359\, calling at all stations to London Bridge via New Cross Gate. Alternatively\, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run
+DTEND:20270120T012900Z
+DTSTART:20270119T233000Z
 SUMMARY:Windrush line: Part Closure
-UID:70650282-9411-4539-a621-d08dbd39941f@7065.org
+UID:36f1b4e5-50fa-447b-9a86-9c307430ff4f@36f1.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-27T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Boxing Day\, 26 December\, no service between Sydenham and Crystal Palace.
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-31T20:45:00&endDate=2027-01-01T10:30:00">Disruption map.</a>\n\nWINDRUSH LINE: From 2045 Thursday 31 December until 1030 New Years Day 1 January\, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53\, 177 or 453.
+DTEND:20270101T103000Z
+DTSTART:20261231T204500Z
+SUMMARY:Windrush line: Part Closure
+UID:3fd4df58-cec8-4f5f-bb87-8ef34d683c3d@3fd4.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2026-12-27T08:15:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 27 December\, the 0729 and 07:59 first trains from Clapham Junction to Dalston Junction will not run. Customers should use the 0744 departure from Clapham Junction to Highbury & Islington\, this replaces the 0747 Battersea Park to Highbury & Islington train
+DTEND:20261227T081500Z
+DTSTART:20261227T043000Z
+SUMMARY:Windrush line: Reduced Service
+UID:ebf6cbd3-7090-4fc1-9d5b-8917c5073aac@ebf6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-27T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Boxing Day\, 26 December\, no service between Surrey Quays and Battersea Park / Clapham Junction / New Cross.
 DTEND:20261227T012900Z
 DTSTART:20261226T043000Z
 SUMMARY:Windrush line: Part Closure
-UID:f3d98f92-5a28-4818-afa6-84b47a5768b7@f3d9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2026-12-28T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 27 December\, a reduced service will run between New Cross Gate and Crystal Palace. Trains will run every 30 minutes.
-DTEND:20261228T012900Z
-DTSTART:20261227T043000Z
-SUMMARY:Windrush line: Reduced Service
-UID:2fd48d0b-f4e3-4ac0-8389-280823cf9d66@2fd4.org
+UID:c7a22ec8-2299-45e5-9451-bb0d1be7f0b0@c7a2.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-24T22:15:00&endDate=2027-02-25T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 22\, Tuesday 23\, Wednesday 24 and Thursday 25 February\, after 2215 each evening\, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction)\, and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147\; West Croydon to Highbury & Islington 2246
 DTEND:20270225T012900Z
 DTSTART:20270224T221500Z
 SUMMARY:Windrush line: Part Closure
-UID:51be65e1-bc0e-479e-996a-f348ed3108d7@51be.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-25T22:15:00&endDate=2027-02-26T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 22\, Tuesday 23\, Wednesday 24 and Thursday 25 February\, after 2215 each evening\, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction)\, and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147\; West Croydon to Highbury & Islington 2246
-DTEND:20270226T012900Z
-DTSTART:20270225T221500Z
-SUMMARY:Windrush line: Part Closure
-UID:2f6489a4-bb6a-4e1f-8918-e38cd24f2599@2f64.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-18T23:30:00&endDate=2027-01-19T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 18\, Tuesday 19 and Wednesday 20 January\, after 2330 each evening\, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Crystal Palace\, Gipsy Hill\, West Norwood\, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359\, calling at all stations to London Bridge via New Cross Gate. Alternatively\, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run
-DTEND:20270119T012900Z
-DTSTART:20270118T233000Z
-SUMMARY:Windrush line: Part Closure
-UID:5ec59afb-8061-4689-a8b5-fbe3bdb05f53@5ec5.org
+UID:8772e2d7-91c2-48e3-97d6-b6f865d82c04@8772.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-22T22:15:00&endDate=2027-02-23T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 22\, Tuesday 23\, Wednesday 24 and Thursday 25 February\, after 2215 each evening\, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction)\, and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147\; West Croydon to Highbury & Islington 2246
 DTEND:20270223T012900Z
 DTSTART:20270222T221500Z
 SUMMARY:Windrush line: Part Closure
-UID:b7d509c2-3329-4fa0-948b-49941d1a7de0@b7d5.org
+UID:a52cebde-fda5-464e-94b3-beceec3948f3@a52c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-20T23:30:00&endDate=2027-01-21T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 18\, Tuesday 19 and Wednesday 20 January\, after 2330 each evening\, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Crystal Palace\, Gipsy Hill\, West Norwood\, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359\, calling at all stations to London Bridge via New Cross Gate. Alternatively\, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run
+DTEND:20270121T012900Z
+DTSTART:20270120T233000Z
+SUMMARY:Windrush line: Part Closure
+UID:34cf0644-6517-41aa-94d6-8b9ce139afed@34cf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2026-12-28T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 27 December\, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53\, 177 or 453.
+DTEND:20261228T012900Z
+DTSTART:20261227T043000Z
+SUMMARY:Windrush line: Part Closure
+UID:6c79d881-7153-4cad-aaa2-edad518d0e29@6c79.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-25T22:15:00&endDate=2027-02-26T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 22\, Tuesday 23\, Wednesday 24 and Thursday 25 February\, after 2215 each evening\, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction)\, and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147\; West Croydon to Highbury & Islington 2246
+DTEND:20270226T012900Z
+DTSTART:20270225T221500Z
+SUMMARY:Windrush line: Part Closure
+UID:a5ec775a-fde0-4320-9de7-c520862fcc86@a5ec.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T22:00:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 7 February\, from 2200\, no service between Surrey Quays and New Cross. Customers should use Windrush Line services to New Cross Gate and then walk or use local bus routes 53\, 177 or 453.
+DTEND:20270208T012900Z
+DTSTART:20270207T220000Z
+SUMMARY:Windrush line: Part Closure
+UID:d3e14c1e-dd3f-473f-bfc1-dc2b09086838@d3e1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T22:15:00&endDate=2027-02-24T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 22\, Tuesday 23\, Wednesday 24 and Thursday 25 February\, after 2215 each evening\, no service between Sydenham and West Croydon. West Croydon trains will divert to and depart from Crystal Palace. Use local buses via any reasonable route or Southern Railway trains between Sydenham and Norwood Junction. Tickets will also be accepted on Southern Railway trains between Crystal Palace and East Croydon (via Norwood Junction)\, and on two Southern Railway rail replacement buses departing Norwood Junction at 2318 and 0013 for West Croydon via Selhurst (and onward to Sutton). Last through trains: Highbury & Islington to West Croydon 2147\; West Croydon to Highbury & Islington 2246
+DTEND:20270224T012900Z
+DTSTART:20270223T221500Z
+SUMMARY:Windrush line: Part Closure
+UID:0656749f-33f1-46c9-9455-443c6dc72115@0656.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-18T23:30:00&endDate=2027-01-19T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Monday 18\, Tuesday 19 and Wednesday 20 January\, after 2330 each evening\, no service between New Cross Gate and West Croydon / Crystal Palace. Rail replacement buses will run as follows: The bus for Crystal Palace will depart London Bridge at 2358 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Crystal Palace\, Gipsy Hill\, West Norwood\, Tulse Hill and Streatham Hill. The bus for East Croydon will depart London Bridge at 0035 calling at New Cross Gate\, Brockley\, Honor Oak Park\, Forest Hill\, Sydenham\, Norwood Junction and East Croydon (Arr 01:27). One return bus from Crystal Palace departs at 2359\, calling at all stations to London Bridge via New Cross Gate. Alternatively\, use local buses or trams via any reasonable route. The 2232 and 2247 trains from Highbury & Islington to West Croydon will both divert to Crystal Palace. The 2338 train from Dalston Junction to New Cross Gate will not run
+DTEND:20270119T012900Z
+DTSTART:20270118T233000Z
+SUMMARY:Windrush line: Part Closure
+UID:07e3513d-02b9-493a-b757-456e4f63ba7d@07e3.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nWINDRUSH LINE: Christmas Day\, 25 December\, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable.
 DTEND:20261225T235900Z
 DTSTART:20261225T013000Z
 SUMMARY:Windrush line: Planned Closure
-UID:8e44012c-bd50-42c1-aad8-dfaab9de0325@8e44.org
+UID:2abe9933-7ab5-4ba5-ac32-f8075851b735@2abe.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-27T04:30:00&endDate=2026-12-28T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 27 December\, a reduced service will run between New Cross Gate and Crystal Palace. Trains will run every 30 minutes.
+DTEND:20261228T012900Z
+DTSTART:20261227T043000Z
+SUMMARY:Windrush line: Reduced Service
+UID:e3b6b397-a641-4875-a105-efa8c14e3b87@e3b6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T04:30:00&endDate=2027-02-14T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Saturday 13 February\, no service between Surrey Quays and Battersea Park / Clapham Junction. Use SOUTHERN connections between Clapham Junction and Battersea Park. Replacement bus service M operates between Canada Water and Clapham Junction via Surrey Quays\, Queens Road Peckham\, Peckham Rye\, Denmark Hill\, Clapham High Street and Wandsworth Road.
+DTEND:20270214T012900Z
+DTSTART:20270213T043000Z
+SUMMARY:Windrush line: Part Closure
+UID:b86f5a66-9a01-426c-8bce-cce9463c29bc@b86f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T04:30:00&endDate=2027-02-07T08:00:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 7 February\, until 0800\, no service between Sydenham and West Croydon. Customers should use local buses or trams via any reasonable route. First Trains: New Cross Gate to West Croydon 0747\; West Croydon to New Cross Gate 0818. In addition\, SOUTHERN trains between London Bridge and Caterham will not call at Norwood Junction at this time.
+DTEND:20270207T080000Z
+DTSTART:20270207T043000Z
+SUMMARY:Windrush line: Part Closure
+UID:0b854f15-6429-4e51-9c44-ee623dc0bfb5@0b85.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 10 January\, no service between Sydenham and Crystal Palace. Please use London Buses connections between Anerley and Crystal Palace.
+DTEND:20270111T012900Z
+DTSTART:20270110T043000Z
+SUMMARY:Windrush line: Part Closure
+UID:c27983eb-9436-4dfc-b779-f3f535c55d6e@c279.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T22:15:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nWINDRUSH LINE: Sunday 7 February\, after 2215\, no service between Highbury & Islington and Dalston Junction. Rail replacement buses will run as follows: Service S: Highbury & Islington - Canonbury (St Paul's Road) - Dalston Junction. Alternatively\, use local bus route 30 between Highbury & Islington\, Canonbury and Dalston. Last through trains: Highbury & Islington to Dalston Junction 2219\; Dalston Junction to Highbury & Islington 2210 (A later train runs from Dalston Kingsland to Highbury & Islington at 2218)
+DTEND:20270208T012900Z
+DTSTART:20270207T221500Z
+SUMMARY:Windrush line: Part Closure
+UID:4f15b9ff-d3bf-49a5-8bfe-439fb4b3ce3a@4f15.org
 END:VEVENT
 END:VCALENDAR
