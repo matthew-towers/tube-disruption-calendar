@@ -3,80 +3,52 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Metropolitan disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-19T12:00:00&endDate=2026-12-20T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Saturday 19 until 11:59 Sunday 20 December. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20261220T115900Z
-DTSTART:20261219T120000Z
-SUMMARY:Metropolitan: Special Service
-UID:94954937-64d2-4f7f-aeb6-83c24532b63a@9495.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270224T115900Z
-DTSTART:20270223T120000Z
-SUMMARY:Metropolitan: Special Service
-UID:935e9260-8158-4757-8650-34662bde352f@935e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-04T12:00:00&endDate=2027-01-05T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Monday 4 until 11:59 Tuesday 5 January. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270105T115900Z
-DTSTART:20270104T120000Z
-SUMMARY:Metropolitan: Special Service
-UID:9bd180aa-ee34-4676-8c5d-b8b1c8c007ca@9bd1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-06T12:00:00&endDate=2027-01-07T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 6 until 11:59 Thursday 7 January. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270107T115900Z
-DTSTART:20270106T120000Z
-SUMMARY:Metropolitan: Special Service
-UID:040dbafc-5191-44e1-9873-3aeaba4c0870@040d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270218T115900Z
-DTSTART:20270217T120000Z
-SUMMARY:Metropolitan: Special Service
-UID:15f2ed27-c008-457a-9f6d-6ad0992f662f@15f2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-18T04:30:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Thursday 18\, Friday 19\, Saturday 20 and Sunday 21 February\, no service between Harrow-on-the-Hill and Amersham / Chesham / Watford. There will also be no CHILTERN RAILWAYS services between Marylebone and Amersham.
-DTEND:20270222T012900Z
-DTSTART:20270218T043000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T04:30:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Saturday 13 and Sunday 14 February\, no service between Harrow-on-the-Hill and Aldgate. There is also no JUBILEE LINE service between Waterloo and Stanmore. Use CHILTERN RAILWAYS services between Harrow-on-the-Hill and Marylebone. Replacement buses operate between Stonebridge Park\, Wembley Park\, Preston Road\, Kenton (for Bakerloo and Lioness lines)\, Northwick Park (Hospital) and Harrow-on-the-Hill.
+DTEND:20270215T012900Z
+DTSTART:20270213T043000Z
 SUMMARY:Metropolitan: Part Closure
-UID:f0641227-907f-4a50-b7ba-48178801f28a@f064.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the-Hill and Uxbridge. There will also be no PICCADILLY LINE service between Acton Town and Uxbridge. Replacement buses operate.
-DTEND:20270118T012900Z
-DTSTART:20270116T043000Z
-SUMMARY:Metropolitan: Part Closure
-UID:6650f683-067b-491f-910d-bc4c5043ab78@6650.org
+UID:de41a6e2-2320-40b4-8382-2690b639ee9a@de41.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-01T02:00:00&endDate=2027-01-01T09:00:00">Disruption map.</a>\n\nMETROPOLITAN LINE: New Years Day\, 1 January\, between 0200 and 0900\, no service between Baker Street and Aldgate. Use CIRCLE and HAMMERSMITH & CITY LINE services instead.
 DTEND:20270101T090000Z
 DTSTART:20270101T020000Z
 SUMMARY:Metropolitan: Part Closure
-UID:c8edb92d-a784-425e-a5ea-8b9ad7aa730e@c8ed.org
+UID:5824fad5-4647-40d5-9e63-7433be84c36d@5824.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the-Hill and Uxbridge. There will also be no PICCADILLY LINE service between Acton Town and Uxbridge. Replacement buses operate.
+DTEND:20270118T012900Z
+DTSTART:20270116T043000Z
+SUMMARY:Metropolitan: Part Closure
+UID:ba800404-468d-4e8e-be3b-d42a44282115@ba80.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
 DTEND:20261225T235900Z
 DTSTART:20261225T013000Z
 SUMMARY:Metropolitan: Planned Closure
-UID:77c436a2-c787-4ac3-a02d-4567e79d8b73@77c4.org
+UID:6d10b0e9-602d-4cca-a543-87d2dc64fc26@6d10.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T12:00:00&endDate=2026-12-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Thursday 17 until 11:59 Friday 18 December. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20261218T115900Z
-DTSTART:20261217T120000Z
-SUMMARY:Metropolitan: Special Service
-UID:517f6f0d-fd18-4bf8-ae07-81217a64a05b@517f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T04:30:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Saturday 13 and Sunday 14 February\, no service between Harrow-on-the-Hill and Aldgate. There is also no JUBILEE LINE service between Waterloo and Stanmore. Use CHILTERN RAILWAYS services between Harrow-on-the-Hill and Marylebone. Replacement buses operate between Stonebridge Park\, Wembley Park\, Preston Road\, Kenton (for Bakerloo and Lioness lines)\, Northwick Park (Hospital) and Harrow-on-the-Hill.
-DTEND:20270215T012900Z
-DTSTART:20270213T043000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-18T04:30:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Thursday 18\, Friday 19\, Saturday 20 and Sunday 21 February\, no service between Harrow-on-the-Hill and Amersham / Chesham / Watford. There will also be no CHILTERN RAILWAYS services between Marylebone and Amersham.
+DTEND:20270222T012900Z
+DTSTART:20270218T043000Z
 SUMMARY:Metropolitan: Part Closure
-UID:e83990b9-257c-49e8-8ab0-096b29a3149e@e839.org
+UID:ea280df7-485f-460f-ab0b-57bec4535f8e@ea28.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270218T115900Z
+DTSTART:20270217T120000Z
+SUMMARY:Metropolitan: Special Service
+UID:1e5b99b9-fee8-474f-8969-68c7925fffb0@1e5b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270224T115900Z
+DTSTART:20270223T120000Z
+SUMMARY:Metropolitan: Special Service
+UID:31c7796f-2286-454e-bec5-5ce4a0afe05c@31c7.org
 END:VEVENT
 END:VCALENDAR
