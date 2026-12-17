@@ -3,395 +3,374 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Mildmay line disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-10T22:25:00&endDate=2027-02-10T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8\, Tuesday 9\, Wednesday 10 and Thursday 11 February\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
-DTEND:20270210T233000Z
-DTSTART:20270210T222500Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-25T22:00:00&endDate=2027-01-25T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
+DTEND:20270125T233000Z
+DTSTART:20270125T220000Z
 SUMMARY:Mildmay line: Reduced Service
-UID:ac0a87e7-a0d5-4552-bc8d-15b4a5b219e3@ac0a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T22:00:00&endDate=2026-12-17T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
-DTEND:20261217T233000Z
-DTSTART:20261217T220000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:40a63ef7-8980-4e66-9cfd-9c4a28009ef9@40a6.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T04:30:00&endDate=2026-12-16T06:15:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, until 0615 each morning\, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush\, and the 0651 Stratford to Richmond train starts at Acton Central.
-DTEND:20261216T061500Z
-DTSTART:20261216T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:09d95101-157a-4778-b440-f6380526f032@09d9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-21T23:00:00&endDate=2027-01-22T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Wednesday 20 and Thursday 21 January\, after 2300 each evening\, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218\; Richmond to Stratford 2232\; Willesden Junction to Stratford 2252. The 2249 train from Clapham Junction to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run
-DTEND:20270122T012900Z
-DTSTART:20270121T230000Z
-SUMMARY:Mildmay line: Part Closure
-UID:e48ea682-a247-40ed-ae3b-8349671f2194@e48e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-28T22:00:00&endDate=2027-01-28T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
-DTEND:20270128T233000Z
-DTSTART:20270128T220000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:9cb56801-a40d-41d6-b341-870c474694de@9cb5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 7 February\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
-DTEND:20270208T012900Z
-DTSTART:20270207T043000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:c9c90b1e-6e13-481b-92be-f54d2f8fc936@c9c9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-18T23:45:00&endDate=2027-01-19T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 18 and Tuesday 19 January\, after 2345 each evening\, no westbound service from Stratford to Camden Road. The 2359 and 0015 services from Stratford will start from Camden Road at 0018 and 0035. Customers should use the last westbound service from Stratford at 2344\, or local bus routes 30\, 274\, 388\, 393 or 488.
-DTEND:20270119T012900Z
-DTSTART:20270118T234500Z
-SUMMARY:Mildmay line: Part Closure
-UID:23ec20d4-4759-4c0c-b8f6-2d272ec5fdaa@23ec.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 30 and Sunday 31 January\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
-DTEND:20270201T012900Z
-DTSTART:20270130T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:3a1b28cb-32f6-4d2e-a511-7ef7bb7f2065@3a1b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-19T23:45:00&endDate=2027-01-20T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 18 and Tuesday 19 January\, after 2345 each evening\, no westbound service from Stratford to Camden Road. The 2359 and 0015 services from Stratford will start from Camden Road at 0018 and 0035. Customers should use the last westbound service from Stratford at 2344\, or local bus routes 30\, 274\, 388\, 393 or 488.
-DTEND:20270120T012900Z
-DTSTART:20270119T234500Z
-SUMMARY:Mildmay line: Part Closure
-UID:244f581c-9682-4ed0-85ec-720cc092a0c7@244f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-27T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Boxing Day\, 26 December\, no service between Willesden Junction and Richmond / Shepherds Bush. Please use local London Buses services\, and DISTRICT LINE services between Gunnersbury\, Kew Gardens and Richmond.
-DTEND:20261227T012900Z
-DTSTART:20261226T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:9c20ef8d-7a98-4702-b31e-0aee9574d17a@9c20.org
+UID:32af8183-64a2-446e-8497-6082d3229694@32af.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T23:45:00&endDate=2027-01-27T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, after 2345 each evening\, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction\, Northern line from Camden Town\, or local bus routes 1\, 24\, 46 88 and 214 from Camden Road / Camden Town.
 DTEND:20270127T012900Z
 DTSTART:20270126T234500Z
 SUMMARY:Mildmay line: Part Closure
-UID:3ee059c9-e538-4c33-ba80-7c1e836b432b@3ee0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 7 February\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction\, except after 2215. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
-DTEND:20270208T012900Z
-DTSTART:20270207T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:aa13ac81-6301-4d85-b1e2-a2216f664804@aa13.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 9 and Sunday 10 January\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
-DTEND:20270111T012900Z
-DTSTART:20270109T043000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:61ba49db-9e8a-4458-b641-cd37636ca883@61ba.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 30 and Sunday 31 January\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
-DTEND:20270201T012900Z
-DTSTART:20270130T043000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:c7a52509-01d4-47ab-b811-870aeebcda83@c7a5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-29T22:25:00&endDate=2026-12-29T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 29\, Wednesday 30 and Thursday 31 December\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
-DTEND:20261229T233000Z
-DTSTART:20261229T222500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:68ec825c-7134-491c-b1ba-94741a722eb9@68ec.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-27T04:30:00&endDate=2027-01-27T06:15:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 26\, Wednesday 27 and Friday 29 January\, until 0615 each morning\, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush\, and the 0651 Stratford to Richmond train starts at Acton Central.
-DTEND:20270127T061500Z
-DTSTART:20270127T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:f2f5c3fd-6896-43d6-8bca-6cf2df2989db@f2f5.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 16 and Sunday 17 January\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
-DTEND:20270118T012900Z
-DTSTART:20270116T043000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:1450840f-a167-48d7-9a50-a833f4405f21@1450.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T23:45:00&endDate=2026-12-17T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, after 2345 each evening\, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction\, Northern line from Camden Town\, or local bus routes 1\, 24\, 46 88 and 214 from Camden Road / Camden Town.
-DTEND:20261217T012900Z
-DTSTART:20261216T234500Z
-SUMMARY:Mildmay line: Part Closure
-UID:c6e7b8a8-ef0b-4737-b440-cedcbffa4b73@c6e7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T19:30:00&endDate=2027-02-14T12:00:00">Disruption map.</a>\n\nMILDMAY LINE: From 1930 Saturday 13 until 1200 Sunday 14 February\, no service between Shepherds Bush and Willesden Junction. SOUTHERN services will not operate between Shepherds Bush and Watford Junction.
-DTEND:20270214T120000Z
-DTSTART:20270213T193000Z
-SUMMARY:Mildmay line: Part Closure
-UID:fbd3247c-65fd-41e0-a2df-a090756c9843@fbd3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Christmas Day\, 25 December\, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable.
-DTEND:20261225T235900Z
-DTSTART:20261225T013000Z
-SUMMARY:Mildmay line: Planned Closure
-UID:d5073429-1d26-4b73-9b83-cdbffbe9cd8b@d507.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-25T22:00:00&endDate=2027-01-25T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
-DTEND:20270125T233000Z
-DTSTART:20270125T220000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:9e940431-a3ff-4356-ad7c-21a79926560a@9e94.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-16T22:00:00&endDate=2026-12-16T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
-DTEND:20261216T233000Z
-DTSTART:20261216T220000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:31ddc73a-d4e0-4968-b621-b154de6dbdd7@31dd.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 16 and Sunday 17 January\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
-DTEND:20270118T012900Z
-DTSTART:20270116T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:94577701-6749-4a7a-ad31-3ae2f1e03a46@9457.org
+UID:504f501c-7b67-4e44-9d9d-7ce659f1da4a@504f.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T04:30:00&endDate=2026-12-17T06:15:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, until 0615 each morning\, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush\, and the 0651 Stratford to Richmond train starts at Acton Central.
 DTEND:20261217T061500Z
 DTSTART:20261217T043000Z
 SUMMARY:Mildmay line: Part Closure
-UID:d5cff469-9eaa-474d-b27d-cfde8ce35f8d@d5cf.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T21:00:00&endDate=2027-02-06T23:45:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 6 February\, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run.
-DTEND:20270206T234500Z
-DTSTART:20270206T210000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:386749b2-7941-40dc-b686-eddd92d4c2f3@3867.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T08:45:00&endDate=2027-02-07T10:00:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 7 February\, the 0848 Willesden Junction to Clapham Junction and 0915 Gospel Oak to Clapham Junction trains both start at Shepherds Bush instead.
-DTEND:20270207T100000Z
-DTSTART:20270207T084500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:8b1b5233-aa56-44de-96a3-c0a508c782f9@8b1b.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T04:30:00&endDate=2027-01-26T06:15:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 26\, Wednesday 27 and Friday 29 January\, until 0615 each morning\, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush\, and the 0651 Stratford to Richmond train starts at Acton Central.
-DTEND:20270126T061500Z
-DTSTART:20270126T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:e4e13647-f44c-4011-94d8-e3a1f8f0a2e6@e4e1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-08T05:40:00&endDate=2027-02-08T05:45:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8 February\, the 0543 first train from Stratford to Richmond will start from Hackney Wick at 0547. Customers from Stratford should use the next train at 0547.
-DTEND:20270208T054500Z
-DTSTART:20270208T054000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:940f05af-7a5b-45c8-aa13-4fff5a5c53ec@940f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 10 January\, no service between Willesden Junction and Clapham Junction. There will also be no SOUTHERN services between Watford Junction and Clapham Junction. Please use local London Buses services.
-DTEND:20270111T012900Z
-DTSTART:20270110T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:22a81e44-3bf8-41d2-934a-b45c05230615@22a8.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-09T22:25:00&endDate=2027-02-09T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8\, Tuesday 9\, Wednesday 10 and Thursday 11 February\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
-DTEND:20270209T233000Z
-DTSTART:20270209T222500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:9610ff66-6a92-4c28-bc43-2d7e075fea14@9610.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-11T22:25:00&endDate=2027-02-11T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8\, Tuesday 9\, Wednesday 10 and Thursday 11 February\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
-DTEND:20270211T233000Z
-DTSTART:20270211T222500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:7b14f93b-bea7-49a8-aa82-50e933eea3d8@7b14.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-18T21:55:00&endDate=2027-02-18T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Thursday 18 February\, the 2159 train from Stratford to Richmond will terminate at Camden Road at 2219. The 2318 train from Richmond to Willesden Junction will not run
-DTEND:20270218T235900Z
-DTSTART:20270218T215500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:1f8d0f89-4f80-4df7-8c18-d7419d9e4457@1f8d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-30T22:25:00&endDate=2026-12-30T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 29\, Wednesday 30 and Thursday 31 December\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
-DTEND:20261230T233000Z
-DTSTART:20261230T222500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:64b33133-6488-484c-b2e5-7b4611d1f916@64b3.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-31T22:25:00&endDate=2026-12-31T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 29\, Wednesday 30 and Thursday 31 December\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
-DTEND:20261231T233000Z
-DTSTART:20261231T222500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:fe3824b5-f156-4ad0-89bf-aed2d4ccf4c9@fe38.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-23T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 23 and Sunday 24 January\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
-DTEND:20270125T012900Z
-DTSTART:20270123T043000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:541e1596-8d66-40ef-a741-36c4b0b0f6e8@541e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-22T21:55:00&endDate=2027-01-22T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Friday 22 January\, the 2159 train from Stratford to Richmond will terminate at Camden Road at 2219. The 2318 train from Richmond to Willesden Junction will not run
-DTEND:20270122T235900Z
-DTSTART:20270122T215500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:c11f1eb8-1ade-468b-be24-44aa3aef35af@c11f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T23:45:00&endDate=2026-12-18T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, after 2345 each evening\, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction\, Northern line from Camden Town\, or local bus routes 1\, 24\, 46 88 and 214 from Camden Road / Camden Town.
-DTEND:20261218T012900Z
-DTSTART:20261217T234500Z
-SUMMARY:Mildmay line: Part Closure
-UID:669e2ec5-ffdc-4f6f-9767-ce85f1c130e0@669e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-05T21:55:00&endDate=2027-02-05T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Friday 5 February\, the 2159 train from Stratford to Richmond will terminate at Camden Road at 2219. The 2318 train from Richmond to Willesden Junction will not run
-DTEND:20270205T235900Z
-DTSTART:20270205T215500Z
-SUMMARY:Mildmay line: Reduced Service
-UID:3799fe30-46e6-4eb9-9c8b-b758c2ffdb5d@3799.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-21T04:30:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 21 February\, a reduced service operates between Clapham Junction and Shepherds Bush.
-DTEND:20270222T012900Z
-DTSTART:20270221T043000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:b70ebeaa-e01d-4daf-b9d8-947321952844@b70e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T04:30:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 14 February\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
-DTEND:20270215T012900Z
-DTSTART:20270214T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:e30a81d9-59e6-41b7-b331-2d691f16e886@e30a.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T22:00:00&endDate=2027-01-26T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
-DTEND:20270126T233000Z
-DTSTART:20270126T220000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:5f3222f9-d1b0-4240-925c-9265257170f2@5f32.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-20T04:30:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 20 and Sunday 21 February\, no service between Gospel Oak and Richmond / Shepherds Bush via West Hampstead. A special service operates between Stratford and Willesden Junction (Low Level) via all stations to Camden Road\, then South Hampstead\, Kilburn High Road\, Queens Park and Kensal Green. Use local buses between Willesden Junction and Shepherds Bush\, and DISTRICT LINE services between Gunnersbury\, Kew Gardens and Richmond. Replacement buses operate.
-DTEND:20270222T012900Z
-DTSTART:20270220T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:7768208a-eb23-4d33-bd3d-56a29b02ae48@7768.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T19:30:00&endDate=2027-02-14T12:00:00">Disruption map.</a>\n\nMILDMAY LINE: From 1930 Saturday 13 until 1200 Sunday 14 February\, a reduced service operates between Clapham Junction and Shepherds Bush.
-DTEND:20270214T120000Z
-DTSTART:20270213T193000Z
-SUMMARY:Mildmay line: Reduced Service
-UID:61240839-0ee6-43da-8af3-4b21f0b88271@6124.org
+UID:0826bb49-caac-4dba-8784-70e950ef4a04@0826.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-18T04:30:00&endDate=2026-12-18T06:15:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 15\, Wednesday 16\, Thursday 17 and Friday 18 December\, until 0615 each morning\, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush\, and the 0651 Stratford to Richmond train starts at Acton Central.
 DTEND:20261218T061500Z
 DTSTART:20261218T043000Z
 SUMMARY:Mildmay line: Part Closure
-UID:4d39cb13-e277-410c-96f4-eb7b63d73e7b@4d39.org
+UID:8d40fed1-2313-4e28-991c-8c338a8952e3@8d40.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-20T21:29:00&endDate=2027-01-20T22:45:00">Disruption map.</a>\n\nMILDMAY LINE: Wednesday 20 and Thursday 21 January\, the 2129 and 2159 trains from Stratford to Richmond\, and 2135 train from Stratford to Clapham Junction\, terminate at Camden Road.
-DTEND:20270120T224500Z
-DTSTART:20270120T212900Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T22:00:00&endDate=2027-01-26T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
+DTEND:20270126T233000Z
+DTSTART:20270126T220000Z
 SUMMARY:Mildmay line: Reduced Service
-UID:193684e3-df42-4df3-9388-98aaed18c7e4@1936.org
+UID:0eb3369d-3b21-4e49-8e2d-c9a0fc7e418b@0eb3.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-25T23:45:00&endDate=2027-01-26T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, after 2345 each evening\, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction\, Northern line from Camden Town\, or local bus routes 1\, 24\, 46 88 and 214 from Camden Road / Camden Town.
-DTEND:20270126T012900Z
-DTSTART:20270125T234500Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-26T04:30:00&endDate=2027-01-26T06:15:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 26\, Wednesday 27 and Friday 29 January\, until 0615 each morning\, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush\, and the 0651 Stratford to Richmond train starts at Acton Central.
+DTEND:20270126T061500Z
+DTSTART:20270126T043000Z
 SUMMARY:Mildmay line: Part Closure
-UID:ca076388-2c78-49f3-9c26-74052c577603@ca07.org
+UID:67ed40b9-2e68-41b4-9086-11c50f975a20@67ed.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-08T22:25:00&endDate=2027-02-08T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8\, Tuesday 9\, Wednesday 10 and Thursday 11 February\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
-DTEND:20270208T233000Z
-DTSTART:20270208T222500Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-28T22:00:00&endDate=2027-01-28T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
+DTEND:20270128T233000Z
+DTSTART:20270128T220000Z
 SUMMARY:Mildmay line: Reduced Service
-UID:2ea7cd2c-76cd-493c-ae01-edf581effe60@2ea7.org
+UID:b343cc79-2c81-433a-9832-c0e717f48ce6@b343.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-08T21:55:00&endDate=2027-01-08T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Friday 8 January\, the 2159 train from Stratford to Richmond will terminate at Camden Road at 2219. The 2318 train from Richmond to Willesden Junction will not run
-DTEND:20270108T235900Z
-DTSTART:20270108T215500Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-21T04:30:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 21 February\, a reduced service operates between Clapham Junction and Shepherds Bush.
+DTEND:20270222T012900Z
+DTSTART:20270221T043000Z
 SUMMARY:Mildmay line: Reduced Service
-UID:eef83605-d524-41fa-88da-78929476aaa2@eef8.org
+UID:b8ef4a30-5036-4da2-83c7-1ae3abf5adf7@b8ef.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 10 January\, no service between Willesden Junction and Clapham Junction. There will also be no SOUTHERN services between Watford Junction and Clapham Junction. Please use local London Buses services.
+DTEND:20270111T012900Z
+DTSTART:20270110T043000Z
+SUMMARY:Mildmay line: Part Closure
+UID:ebd4ebfa-be4e-4d31-a049-627a817ca129@ebd4.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-19T21:45:00&endDate=2027-01-19T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 18 and Tuesday 19 January\, the 2147 Clapham Junction to Stratford train will not run\, the 2203 and 2234 trains from Clapham Junction to Stratford\, and the 2249 train from Richmond to Stratford will terminate at Willesden Junction.
 DTEND:20270119T233000Z
 DTSTART:20270119T214500Z
 SUMMARY:Mildmay line: Reduced Service
-UID:e1b02aeb-6a52-49d3-9914-2250ef662a09@e1b0.org
+UID:d43dfeea-473a-4156-94f5-a87a09f115f7@d43d.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-20T23:00:00&endDate=2027-01-21T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Wednesday 20 and Thursday 21 January\, after 2300 each evening\, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218\; Richmond to Stratford 2232\; Willesden Junction to Stratford 2252. The 2249 train from Clapham Junction to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run
-DTEND:20270121T012900Z
-DTSTART:20270120T230000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 16 and Sunday 17 January\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
+DTEND:20270118T012900Z
+DTSTART:20270116T043000Z
 SUMMARY:Mildmay line: Part Closure
-UID:9aae78d4-4322-4f53-907a-0726dc679487@9aae.org
+UID:7d491d19-c42e-4c84-b3bd-4ed05c9074ff@7d49.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-23T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 23 and Sunday 24 January\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
-DTEND:20270125T012900Z
-DTSTART:20270123T043000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T04:30:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 14 February\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
+DTEND:20270215T012900Z
+DTSTART:20270214T043000Z
 SUMMARY:Mildmay line: Part Closure
-UID:0a2f2dd0-de9c-423a-9db9-6f8da885443b@0a2f.org
+UID:62c87a03-9689-4b82-9c16-1e9ccd1ed75d@62c8.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-21T21:29:00&endDate=2027-01-21T22:45:00">Disruption map.</a>\n\nMILDMAY LINE: Wednesday 20 and Thursday 21 January\, the 2129 and 2159 trains from Stratford to Richmond\, and 2135 train from Stratford to Clapham Junction\, terminate at Camden Road.
-DTEND:20270121T224500Z
-DTSTART:20270121T212900Z
-SUMMARY:Mildmay line: Reduced Service
-UID:a495877e-b47e-4fcc-9c79-55ef013f7c61@a495.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-28T23:45:00&endDate=2027-01-29T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, after 2345 each evening\, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction\, Northern line from Camden Town\, or local bus routes 1\, 24\, 46 88 and 214 from Camden Road / Camden Town.
-DTEND:20270129T012900Z
-DTSTART:20270128T234500Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 30 and Sunday 31 January\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
+DTEND:20270201T012900Z
+DTSTART:20270130T043000Z
 SUMMARY:Mildmay line: Part Closure
-UID:d57211a9-2427-44ee-84df-3987c5016453@d572.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 9 and Sunday 10 January\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
-DTEND:20270111T012900Z
-DTSTART:20270109T043000Z
-SUMMARY:Mildmay line: Part Closure
-UID:1dc5dc4c-a3c1-4b09-ad7f-3e0761a69c9e@1dc5.org
+UID:59e96aa0-a2ab-4dcf-b1ae-b92f2e4ea00a@59e9.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-18T21:45:00&endDate=2027-01-18T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 18 and Tuesday 19 January\, the 2147 Clapham Junction to Stratford train will not run\, the 2203 and 2234 trains from Clapham Junction to Stratford\, and the 2249 train from Richmond to Stratford will terminate at Willesden Junction.
 DTEND:20270118T233000Z
 DTSTART:20270118T214500Z
 SUMMARY:Mildmay line: Reduced Service
-UID:f6ece233-bbfe-4381-9e17-e4494bd764cf@f6ec.org
+UID:4d9c6f67-e7f3-434d-95d0-cb058276c8f7@4d9c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-20T04:30:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 20 and Sunday 21 February\, no service between Gospel Oak and Richmond / Shepherds Bush via West Hampstead. A special service operates between Stratford and Willesden Junction (Low Level) via all stations to Camden Road\, then South Hampstead\, Kilburn High Road\, Queens Park and Kensal Green. Use local buses between Willesden Junction and Shepherds Bush\, and DISTRICT LINE services between Gunnersbury\, Kew Gardens and Richmond. Replacement buses operate.
+DTEND:20270222T012900Z
+DTSTART:20270220T043000Z
+SUMMARY:Mildmay line: Part Closure
+UID:858d808a-e442-4f36-9d76-5e50decfe4f6@858d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 7 February\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
+DTEND:20270208T012900Z
+DTSTART:20270207T043000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:150e303a-0955-48ac-bbed-64a0662c19a9@150e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 9 and Sunday 10 January\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
+DTEND:20270111T012900Z
+DTSTART:20270109T043000Z
+SUMMARY:Mildmay line: Part Closure
+UID:9a864a14-d79b-4e4e-9ce4-687d94efa6a5@9a86.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Christmas Day\, 25 December\, no service throughout the line. Services resume on Boxing Day morning to a revised Sunday timetable.
+DTEND:20261225T235900Z
+DTSTART:20261225T013000Z
+SUMMARY:Mildmay line: Planned Closure
+UID:46032399-e1ff-498d-b0bf-7b477a733ffc@4603.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-31T22:25:00&endDate=2026-12-31T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 29\, Wednesday 30 and Thursday 31 December\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
+DTEND:20261231T233000Z
+DTSTART:20261231T222500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:b1151bf7-fd17-4280-b3cd-4a4459c9a3ba@b115.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T21:00:00&endDate=2027-02-06T23:45:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 6 February\, the 2104 and 2234 Clapham Junction to Stratford trains terminate at Willesden Junction. The 2319 Clapham Junction to Willesden Junction train will not run.
+DTEND:20270206T234500Z
+DTSTART:20270206T210000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:65242441-5890-4e7a-8c39-94f5bd0e68df@6524.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T19:30:00&endDate=2027-02-14T12:00:00">Disruption map.</a>\n\nMILDMAY LINE: From 1930 Saturday 13 until 1200 Sunday 14 February\, a reduced service operates between Clapham Junction and Shepherds Bush.
+DTEND:20270214T120000Z
+DTSTART:20270213T193000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:939fd227-bd02-43f0-b511-08d91c0dbe8e@939f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-08T21:55:00&endDate=2027-01-08T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Friday 8 January\, the 2159 train from Stratford to Richmond will terminate at Camden Road at 2219. The 2318 train from Richmond to Willesden Junction will not run
+DTEND:20270108T235900Z
+DTSTART:20270108T215500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:1e335921-d44e-4bdd-8a78-d235f2a0f3af@1e33.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-09T22:25:00&endDate=2027-02-09T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8\, Tuesday 9\, Wednesday 10 and Thursday 11 February\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
+DTEND:20270209T233000Z
+DTSTART:20270209T222500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:4850f8ed-74e4-4e57-a040-b44271e593e3@4850.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-05T21:55:00&endDate=2027-02-05T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Friday 5 February\, the 2159 train from Stratford to Richmond will terminate at Camden Road at 2219. The 2318 train from Richmond to Willesden Junction will not run
+DTEND:20270205T235900Z
+DTSTART:20270205T215500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:0ec7952a-6e61-4493-ae6c-6033ab5f1f23@0ec7.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 9 and Sunday 10 January\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
+DTEND:20270111T012900Z
+DTSTART:20270109T043000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:6c260199-4786-43c2-8f9f-2f6abb021652@6c26.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-08T22:25:00&endDate=2027-02-08T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8\, Tuesday 9\, Wednesday 10 and Thursday 11 February\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
+DTEND:20270208T233000Z
+DTSTART:20270208T222500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:3e50c3b1-84a4-464c-bbf3-d0e05bcfca0e@3e50.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-29T04:30:00&endDate=2027-01-29T06:15:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 26\, Wednesday 27 and Friday 29 January\, until 0615 each morning\, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush\, and the 0651 Stratford to Richmond train starts at Acton Central.
 DTEND:20270129T061500Z
 DTSTART:20270129T043000Z
 SUMMARY:Mildmay line: Part Closure
-UID:3f78f163-a80b-4804-93f2-17b4f520eaf5@3f78.org
+UID:41d381ec-c460-43a6-8d7d-01b25ee1fe36@41d3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-08T05:40:00&endDate=2027-02-08T05:45:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8 February\, the 0543 first train from Stratford to Richmond will start from Hackney Wick at 0547. Customers from Stratford should use the next train at 0547.
+DTEND:20270208T054500Z
+DTSTART:20270208T054000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:9c1d20bc-e467-471e-8ae1-4392d155f2bd@9c1d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-19T23:45:00&endDate=2027-01-20T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 18 and Tuesday 19 January\, after 2345 each evening\, no westbound service from Stratford to Camden Road. The 2359 and 0015 services from Stratford will start from Camden Road at 0018 and 0035. Customers should use the last westbound service from Stratford at 2344\, or local bus routes 30\, 274\, 388\, 393 or 488.
+DTEND:20270120T012900Z
+DTSTART:20270119T234500Z
+SUMMARY:Mildmay line: Part Closure
+UID:1b1ee39e-40ea-4bed-8b7f-dd8832f216cc@1b1e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-22T21:55:00&endDate=2027-01-22T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Friday 22 January\, the 2159 train from Stratford to Richmond will terminate at Camden Road at 2219. The 2318 train from Richmond to Willesden Junction will not run
+DTEND:20270122T235900Z
+DTSTART:20270122T215500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:873188bb-fbdd-4b2b-ac3b-df64b612804a@8731.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 7 February\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction\, except after 2215. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
+DTEND:20270208T012900Z
+DTSTART:20270207T043000Z
+SUMMARY:Mildmay line: Part Closure
+UID:58063593-7fd6-4670-ba60-be8ffd03ea02@5806.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-27T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Boxing Day\, 26 December\, no service between Willesden Junction and Richmond / Shepherds Bush. Please use local London Buses services\, and DISTRICT LINE services between Gunnersbury\, Kew Gardens and Richmond.
+DTEND:20261227T012900Z
+DTSTART:20261226T043000Z
+SUMMARY:Mildmay line: Part Closure
+UID:d6c88ebd-ded7-4bdd-88d8-cd5493148fe9@d6c8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-11T22:25:00&endDate=2027-02-11T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8\, Tuesday 9\, Wednesday 10 and Thursday 11 February\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
+DTEND:20270211T233000Z
+DTSTART:20270211T222500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:2a367935-0392-432d-a16a-bb5301db25e7@2a36.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-27T04:30:00&endDate=2027-01-27T06:15:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 26\, Wednesday 27 and Friday 29 January\, until 0615 each morning\, no southbound service from Willesden Junction to Shepherds Bush. The 0552 first train from Willesden Junction to Clapham Junction starts from Shepherd's Bush and the 0608 second train from Willesden Junction to Clapham Junction does not run. Use the next service at 0623 or local bus routes 220 or 228. The 0611 Stratford to Clapham Junction train starts at Shepherds Bush\, and the 0651 Stratford to Richmond train starts at Acton Central.
+DTEND:20270127T061500Z
+DTSTART:20270127T043000Z
+SUMMARY:Mildmay line: Part Closure
+UID:f33cc5f6-ed98-4d4c-a08a-0e908c2f07e4@f33c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-28T23:45:00&endDate=2027-01-29T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, after 2345 each evening\, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction\, Northern line from Camden Town\, or local bus routes 1\, 24\, 46 88 and 214 from Camden Road / Camden Town.
+DTEND:20270129T012900Z
+DTSTART:20270128T234500Z
+SUMMARY:Mildmay line: Part Closure
+UID:a1297cbe-01cf-493d-9fc3-7cddc643793b@a129.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-30T22:25:00&endDate=2026-12-30T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 29\, Wednesday 30 and Thursday 31 December\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
+DTEND:20261230T233000Z
+DTSTART:20261230T222500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:7956b6a4-9447-40c1-bda8-642e398bdb7f@7956.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-21T21:29:00&endDate=2027-01-21T22:45:00">Disruption map.</a>\n\nMILDMAY LINE: Wednesday 20 and Thursday 21 January\, the 2129 and 2159 trains from Stratford to Richmond\, and 2135 train from Stratford to Clapham Junction\, terminate at Camden Road.
+DTEND:20270121T224500Z
+DTSTART:20270121T212900Z
+SUMMARY:Mildmay line: Reduced Service
+UID:0008efa8-e1cc-4612-99f8-4ba09ff76d8e@0008.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-18T23:45:00&endDate=2027-01-19T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 18 and Tuesday 19 January\, after 2345 each evening\, no westbound service from Stratford to Camden Road. The 2359 and 0015 services from Stratford will start from Camden Road at 0018 and 0035. Customers should use the last westbound service from Stratford at 2344\, or local bus routes 30\, 274\, 388\, 393 or 488.
+DTEND:20270119T012900Z
+DTSTART:20270118T234500Z
+SUMMARY:Mildmay line: Part Closure
+UID:ae1fa13e-2037-46e2-8f04-79ed4ce09db9@ae1f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-23T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 23 and Sunday 24 January\, no service between Camden Road and Stratford. WINDRUSH LINE services operate between Highbury & Islington and Dalston Junction. Replacement bus service S operates between Camden Road and Stratford via Holloway Road (for Piccadilly line)\, Highbury & Islington (for Caledonian Road & Barnsbury)\, Canonbury (St Pauls Road)\, Dalston Junction (for Dalston Kingsland)\, Hackney Central\, Homerton and Hackney Wick.
+DTEND:20270125T012900Z
+DTSTART:20270123T043000Z
+SUMMARY:Mildmay line: Part Closure
+UID:00238880-2b02-4a64-a494-36bd6f0b804e@0023.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-21T23:00:00&endDate=2027-01-22T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Wednesday 20 and Thursday 21 January\, after 2300 each evening\, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218\; Richmond to Stratford 2232\; Willesden Junction to Stratford 2252. The 2249 train from Clapham Junction to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run
+DTEND:20270122T012900Z
+DTSTART:20270121T230000Z
+SUMMARY:Mildmay line: Part Closure
+UID:b466ce45-17db-4819-b52a-05994d340a15@b466.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 16 and Sunday 17 January\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
+DTEND:20270118T012900Z
+DTSTART:20270116T043000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:28731513-e3a7-4350-a099-864ea8ada279@2873.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 30 and Sunday 31 January\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
+DTEND:20270201T012900Z
+DTSTART:20270130T043000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:c59dd71f-ca01-4ffa-ae05-c78bb6125f71@c59d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-10T22:25:00&endDate=2027-02-10T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 8\, Tuesday 9\, Wednesday 10 and Thursday 11 February\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
+DTEND:20270210T233000Z
+DTSTART:20270210T222500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:86fb3cd0-b32a-4ab2-9177-ea60479cdff7@86fb.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-20T21:29:00&endDate=2027-01-20T22:45:00">Disruption map.</a>\n\nMILDMAY LINE: Wednesday 20 and Thursday 21 January\, the 2129 and 2159 trains from Stratford to Richmond\, and 2135 train from Stratford to Clapham Junction\, terminate at Camden Road.
+DTEND:20270120T224500Z
+DTSTART:20270120T212900Z
+SUMMARY:Mildmay line: Reduced Service
+UID:eb5bb24c-a46f-437d-828a-f63782740532@eb5b.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T22:00:00&endDate=2026-12-17T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, the 2203 and 2234 trains from Clapham Junction to Stratford operate between Clapham Junction and Willesden Junction only.
+DTEND:20261217T233000Z
+DTSTART:20261217T220000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:e6cff943-3ab1-468a-878c-5a5d4d9872a9@e6cf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-23T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Saturday 23 and Sunday 24 January\, a reduced service operates between Camden Road and Willesden Junction. Trains operate every 15 minutes.
+DTEND:20270125T012900Z
+DTSTART:20270123T043000Z
+SUMMARY:Mildmay line: Reduced Service
+UID:153f8864-e4f5-4552-9467-864e761297b6@153f.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-17T23:45:00&endDate=2026-12-18T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 14\, Tuesday 15\, Wednesday 16 and Thursday 17 December\, after 2345 each evening\, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction\, Northern line from Camden Town\, or local bus routes 1\, 24\, 46 88 and 214 from Camden Road / Camden Town.
+DTEND:20261218T012900Z
+DTSTART:20261217T234500Z
+SUMMARY:Mildmay line: Part Closure
+UID:b1eed3ec-9a69-4edb-95eb-c780ac47714a@b1ee.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-29T22:25:00&endDate=2026-12-29T23:30:00">Disruption map.</a>\n\nMILDMAY LINE: Tuesday 29\, Wednesday 30 and Thursday 31 December\, the 2229 train from Stratford to Richmond will terminate at Camden Road at 2249
+DTEND:20261229T233000Z
+DTSTART:20261229T222500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:43f03eb4-1dbb-4033-8cc8-02e7c5e66f5c@43f0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T19:30:00&endDate=2027-02-14T12:00:00">Disruption map.</a>\n\nMILDMAY LINE: From 1930 Saturday 13 until 1200 Sunday 14 February\, no service between Shepherds Bush and Willesden Junction. SOUTHERN services will not operate between Shepherds Bush and Watford Junction.
+DTEND:20270214T120000Z
+DTSTART:20270213T193000Z
+SUMMARY:Mildmay line: Part Closure
+UID:9bc5fec9-779a-41aa-9fad-4d22137e7e6b@9bc5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-20T23:00:00&endDate=2027-01-21T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Wednesday 20 and Thursday 21 January\, after 2300 each evening\, no eastbound service from Willesden Junction to Stratford. Customers should use the last eastbound services detailed below or London Overground services to Euston. Last through trains: Clapham Junction to Stratford 2218\; Richmond to Stratford 2232\; Willesden Junction to Stratford 2252. The 2249 train from Clapham Junction to Stratford will not run. The 2302 train from Richmond to Stratford will terminate at Willesden Junction. The 2318 train from Richmond to Willesden Junction will not run
+DTEND:20270121T012900Z
+DTSTART:20270120T230000Z
+SUMMARY:Mildmay line: Part Closure
+UID:4825271c-9d9d-42dd-9883-3e22e1357413@4825.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-07T08:45:00&endDate=2027-02-07T10:00:00">Disruption map.</a>\n\nMILDMAY LINE: Sunday 7 February\, the 0848 Willesden Junction to Clapham Junction and 0915 Gospel Oak to Clapham Junction trains both start at Shepherds Bush instead.
+DTEND:20270207T100000Z
+DTSTART:20270207T084500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:919c242d-6e1b-414b-8b4e-eca151b49e3b@919c.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-18T21:55:00&endDate=2027-02-18T23:59:00">Disruption map.</a>\n\nMILDMAY LINE: Thursday 18 February\, the 2159 train from Stratford to Richmond will terminate at Camden Road at 2219. The 2318 train from Richmond to Willesden Junction will not run
+DTEND:20270218T235900Z
+DTSTART:20270218T215500Z
+SUMMARY:Mildmay line: Reduced Service
+UID:16478920-213e-43a8-b975-6e1c3b3234a3@1647.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-25T23:45:00&endDate=2027-01-26T01:29:00">Disruption map.</a>\n\nMILDMAY LINE: Monday 25\, Tuesday 26 and Thursday 28 January\, after 2345 each evening\, no westbound service from Camden Road to Willesden Junction. The 2359 and 0015 services from Stratford will terminate at Camden Road. Use London Overground services from Euston to Willesden Junction\, Northern line from Camden Town\, or local bus routes 1\, 24\, 46 88 and 214 from Camden Road / Camden Town.
+DTEND:20270126T012900Z
+DTSTART:20270125T234500Z
+SUMMARY:Mildmay line: Part Closure
+UID:ebbb1fe5-cbb9-4ebe-a287-050ccdedaceb@ebbb.org
 END:VEVENT
 END:VCALENDAR
