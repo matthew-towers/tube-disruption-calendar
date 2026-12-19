@@ -3,73 +3,66 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Central disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:45:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nCENTRAL LINE: Sunday 31 January\, from 0445\, no service between White City and Ealing Broadway / West Ruislip. Replacement bus services operate.
-DTEND:20270201T012900Z
-DTSTART:20270131T044500Z
-SUMMARY:Central: Part Closure
-UID:b33995c7-1dfa-432a-8650-b34b6dc36114@b339.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-01-31T02:15:00">Disruption map.</a>\n\nCENTRAL LINE: Saturday 30 January\, all day\, and until 0215 Sunday 31 January\, no service between Northolt and West Ruislip. Replacement bus service CL2 operates between Northolt and Hillingdon (for Metropolitan line) via South Ruislip\, Ruislip Gardens\, West Ruislip and Ickenham (Long Lane\, for Metropolitan line).
-DTEND:20270131T021500Z
-DTSTART:20270130T043000Z
-SUMMARY:Central: Part Closure
-UID:60e18c5e-5d72-480b-bddf-60337be35ca4@60e1.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T02:15:00&endDate=2027-01-31T04:45:00">Disruption map.</a>\n\nCENTRAL LINE: Sunday 31 January\, between 0215 and 0445\, no service between Marble Arch and Ealing Broadway. Replacement bus service CL1 operates between Marble Arch and Ealing Broadway via Lancaster Gate\, Queensway\, Notting Hill Gate\, Holland Park\, Shepherds Bush\, White City\, East Acton\, North Acton\, West Acton and Ealing Common.
 DTEND:20270131T044500Z
 DTSTART:20270131T021500Z
 SUMMARY:Central: Part Closure
-UID:0662b5fc-4079-437f-b125-dac9a2d41e09@0662.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-18T07:33:22&endDate=2026-12-19T01:29:00">Disruption map.</a>\n\nCentral Line: Minor delays due to train cancellations. 
-DTEND:20261219T012900Z
-DTSTART:20261218T073322Z
-SUMMARY:Central: Minor Delays
-UID:29669871-33e9-4ba0-8d6f-6497958ce29f@2966.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-03T04:45:00&endDate=2027-01-04T01:29:00">Disruption map.</a>\n\nCENTRAL LINE: Sunday 3 January\, from 0445\, no service between White City and Ealing Broadway / West Ruislip. Replacement bus services operate.
-DTEND:20270104T012900Z
-DTSTART:20270103T044500Z
-SUMMARY:Central: Part Closure
-UID:9fd40ede-2807-488c-85d3-c279b7d8d8e5@9fd4.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270224T115900Z
-DTSTART:20270223T120000Z
-SUMMARY:Central: Special Service
-UID:d11c68e8-407c-4f42-a5cd-f4a288451573@d11c.org
+UID:eee4146a-6e29-440f-a666-bb3af729aa6b@eee4.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-27T01:29:00">Disruption map.</a>\n\nCENTRAL LINE: Boxing Day\, 26 December\, no service between White City and Ealing Broadway / Northolt. Replacement bus services operate.
 DTEND:20261227T012900Z
 DTSTART:20261226T043000Z
 SUMMARY:Central: Part Closure
-UID:935485ae-c814-402e-a1f3-b78224c30920@9354.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270218T115900Z
-DTSTART:20270217T120000Z
-SUMMARY:Central: Special Service
-UID:c4e74a2b-4396-4a32-91f9-4ca7a04e491b@c4e7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
-DTEND:20261225T235900Z
-DTSTART:20261225T013000Z
-SUMMARY:Central: Planned Closure
-UID:a5eea78f-b4d4-49e0-924d-af21916c1721@a5ee.org
+UID:a9490d12-8efe-4563-9c40-81b675e706d6@a949.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-03T02:15:00&endDate=2027-01-03T04:45:00">Disruption map.</a>\n\nCENTRAL LINE: Sunday 3 January\, between 0215 and 0445\, no service between Marble Arch and Ealing Broadway. Replacement bus service CL1 operates between Marble Arch and Ealing Broadway via Lancaster Gate\, Queensway\, Notting Hill Gate\, Holland Park\, Shepherds Bush\, White City\, East Acton\, North Acton\, West Acton and Ealing Common.
 DTEND:20270103T044500Z
 DTSTART:20270103T021500Z
 SUMMARY:Central: Part Closure
-UID:dfc3de7d-ab00-4a44-8936-27cc74f3a189@dfc3.org
+UID:e5bcfc86-0495-46ad-91e1-594c0809b8e0@e5bc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270224T115900Z
+DTSTART:20270223T120000Z
+SUMMARY:Central: Special Service
+UID:195a90e8-035d-40c7-9449-dd4ce42aec0b@195a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-03T04:45:00&endDate=2027-01-04T01:29:00">Disruption map.</a>\n\nCENTRAL LINE: Sunday 3 January\, from 0445\, no service between White City and Ealing Broadway / West Ruislip. Replacement bus services operate.
+DTEND:20270104T012900Z
+DTSTART:20270103T044500Z
+SUMMARY:Central: Part Closure
+UID:9bf6e5a3-537b-440a-b36b-698fcbf1f869@9bf6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270218T115900Z
+DTSTART:20270217T120000Z
+SUMMARY:Central: Special Service
+UID:fa935b48-4b32-4510-96ba-e539224074ef@fa93.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:45:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nCENTRAL LINE: Sunday 31 January\, from 0445\, no service between White City and Ealing Broadway / West Ruislip. Replacement bus services operate.
+DTEND:20270201T012900Z
+DTSTART:20270131T044500Z
+SUMMARY:Central: Part Closure
+UID:98e5c597-e19e-445f-9191-dd18d965bdb5@98e5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
+DTEND:20261225T235900Z
+DTSTART:20261225T013000Z
+SUMMARY:Central: Planned Closure
+UID:8c41b56c-b303-4ac7-9b7e-dc77ff2c96e2@8c41.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-01-31T02:15:00">Disruption map.</a>\n\nCENTRAL LINE: Saturday 30 January\, all day\, and until 0215 Sunday 31 January\, no service between Northolt and West Ruislip. Replacement bus service CL2 operates between Northolt and Hillingdon (for Metropolitan line) via South Ruislip\, Ruislip Gardens\, West Ruislip and Ickenham (Long Lane\, for Metropolitan line).
+DTEND:20270131T021500Z
+DTSTART:20270130T043000Z
+SUMMARY:Central: Part Closure
+UID:587e0041-db7b-4dbc-904c-a5fe252b2b96@587e.org
 END:VEVENT
 END:VCALENDAR
