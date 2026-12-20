@@ -3,52 +3,52 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Hammersmith & City disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
-DTEND:20261225T235900Z
-DTSTART:20261225T013000Z
-SUMMARY:Hammersmith & City: Planned Closure
-UID:262bd4e1-137a-422b-8e8e-4657a37411b7@262b.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270218T115900Z
 DTSTART:20270217T120000Z
 SUMMARY:Hammersmith & City: Special Service
-UID:3714bf00-47ff-460e-8626-03398328233a@3714.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-30T01:29:00">Disruption map.</a>\n\nHAMMERSMITH & CITY LINE: Boxing Day\, 26 December to Tuesday 29 December\, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services will not operate on Boxing Day but operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham\, Barking and Upney.
-DTEND:20261230T012900Z
-DTSTART:20261226T043000Z
-SUMMARY:Hammersmith & City: Part Closure
-UID:a0c29f1b-956f-443e-8b93-e4eec0519e11@a0c2.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nHAMMERSMITH & CITY LINE: Sunday 10 January\, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham\, Barking and Upney.
-DTEND:20270111T012900Z
-DTSTART:20270110T043000Z
-SUMMARY:Hammersmith & City: Part Closure
-UID:59876f5a-f108-4f7b-9eb3-85dd962429ba@5987.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270224T115900Z
-DTSTART:20270223T120000Z
-SUMMARY:Hammersmith & City: Special Service
-UID:64c0f5da-7f3f-4f5f-badb-e5d939db4004@64c0.org
+UID:f83f87fb-f7fb-4eb1-a1cf-12e9273563fc@f83f.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T04:30:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nHAMMERSMITH & CITY LINE: Sunday 14 February\, no service between Liverpool Street and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham\, Barking and Upney.
 DTEND:20270215T012900Z
 DTSTART:20270214T043000Z
 SUMMARY:Hammersmith & City: Part Closure
-UID:ed04e7d4-fe5b-4ea1-995b-689a1ee36554@ed04.org
+UID:7098761d-78b1-4e64-9447-743e85e16d6b@7098.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2026-12-30T01:29:00">Disruption map.</a>\n\nHAMMERSMITH & CITY LINE: Boxing Day\, 26 December to Tuesday 29 December\, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services will not operate on Boxing Day but operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham\, Barking and Upney.
+DTEND:20261230T012900Z
+DTSTART:20261226T043000Z
+SUMMARY:Hammersmith & City: Part Closure
+UID:7bdf9548-5277-417c-94ac-0a05c2ea4ce3@7bdf.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nHAMMERSMITH & CITY LINE: Sunday 10 January\, no service between Moorgate and Barking. There will also be no DISTRICT LINE service between East Ham and Barking / Upney. c2c services operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster on other days (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham\, Barking and Upney.
+DTEND:20270111T012900Z
+DTSTART:20270110T043000Z
+SUMMARY:Hammersmith & City: Part Closure
+UID:39b0024d-5e6d-4d0a-98da-31dab8e34e60@39b0.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270224T115900Z
+DTSTART:20270223T120000Z
+SUMMARY:Hammersmith & City: Special Service
+UID:cbba83b6-a155-4721-a893-d83726cc90b5@cbba.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nHAMMERSMITH & CITY LINE: Saturday 6 and Sunday 7 February\, no service between Whitechapel and Barking\, use DISTRICT LINE services.
 DTEND:20270208T012900Z
 DTSTART:20270206T043000Z
 SUMMARY:Hammersmith & City: Part Closure
-UID:36912708-578c-4527-b9b7-4278bb7b7b3c@3691.org
+UID:bfbcbdb3-7a1a-408e-b7c1-d617e41998b3@bfbc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
+DTEND:20261225T235900Z
+DTSTART:20261225T013000Z
+SUMMARY:Hammersmith & City: Planned Closure
+UID:ab61eb23-8cfe-4ff0-8e29-ef04512045c1@ab61.org
 END:VEVENT
 END:VCALENDAR
