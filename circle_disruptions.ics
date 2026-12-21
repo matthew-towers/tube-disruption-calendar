@@ -3,31 +3,38 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Circle disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nCIRCLE LINE: Saturday 6 and Sunday 7 February\, no service between Edgware Road and Aldgate (via Victoria)
-DTEND:20270208T012900Z
-DTSTART:20270206T043000Z
-SUMMARY:Circle: Part Closure
-UID:b4a8c23d-fcae-4ff5-b37c-cff0e2f5f378@b4a8.org
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
+DTEND:20261225T235900Z
+DTSTART:20261225T013000Z
+SUMMARY:Circle: Planned Closure
+UID:0a2eee54-7037-492a-bb04-847023b4e300@0a2e.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270224T115900Z
 DTSTART:20270223T120000Z
 SUMMARY:Circle: Special Service
-UID:a4deaca1-ca9f-468a-be43-682fdbf8b7db@a4de.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
-DTEND:20261225T235900Z
-DTSTART:20261225T013000Z
-SUMMARY:Circle: Planned Closure
-UID:356bfbce-6068-483a-9dc5-81d6e4551933@356b.org
+UID:5660f89c-4fb7-434e-a128-7a43363603bf@5660.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270218T115900Z
 DTSTART:20270217T120000Z
 SUMMARY:Circle: Special Service
-UID:5468ad66-3c63-42a7-bf10-672d0241a7e3@5468.org
+UID:44b1c8d6-7fc4-4f67-bf9b-137913b6077f@44b1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-21T16:50:00&endDate=2026-12-22T01:29:00">Disruption map.</a>\n\nCircle Line: Minor delays due to train cancellations. 
+DTEND:20261222T012900Z
+DTSTART:20261221T165000Z
+SUMMARY:Circle: Minor Delays
+UID:c4715bd4-0ca4-4147-ab52-b9c9442c01f1@c471.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nCIRCLE LINE: Saturday 6 and Sunday 7 February\, no service between Edgware Road and Aldgate (via Victoria)
+DTEND:20270208T012900Z
+DTSTART:20270206T043000Z
+SUMMARY:Circle: Part Closure
+UID:1ded8850-4dd2-4bf0-8d89-9d1fb687d4cc@1ded.org
 END:VEVENT
 END:VCALENDAR

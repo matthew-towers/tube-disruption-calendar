@@ -3,31 +3,31 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Northern disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T01:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nNORTHERN LINE: From 0130 Saturday 9 and all day Sunday 10 January\, including Friday and Saturday Night Tube\, no service between Kennington and Morden. Replacement bus services operate during the day. During Night Tube hours\, please use Night Bus Route N155.
-DTEND:20270111T012900Z
-DTSTART:20270109T013000Z
-SUMMARY:Northern: Part Closure
-UID:2e61c199-9e54-459b-8a4d-cb4cb6cd010a@2e61.org
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270218T115900Z
+DTSTART:20270217T120000Z
+SUMMARY:Northern: Special Service
+UID:a5897817-f9d0-4c34-bd8f-1eec4c0dcec3@a589.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
 DTEND:20261225T235900Z
 DTSTART:20261225T013000Z
 SUMMARY:Northern: Planned Closure
-UID:2536d049-442f-4e10-a94a-f7571d34c007@2536.org
+UID:1a777d0a-1df8-4cc1-93c7-28483b04d83e@1a77.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270218T115900Z
-DTSTART:20270217T120000Z
-SUMMARY:Northern: Special Service
-UID:d3b77fca-e38b-4742-aee8-9f2174a79455@d3b7.org
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T01:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nNORTHERN LINE: From 0130 Saturday 9 and all day Sunday 10 January\, including Friday and Saturday Night Tube\, no service between Kennington and Morden. Replacement bus services operate during the day. During Night Tube hours\, please use Night Bus Route N155.
+DTEND:20270111T012900Z
+DTSTART:20270109T013000Z
+SUMMARY:Northern: Part Closure
+UID:1660188f-de43-4caa-a3f9-580dae0adec0@1660.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270224T115900Z
 DTSTART:20270223T120000Z
 SUMMARY:Northern: Special Service
-UID:95a79b24-4346-4614-b275-59becc5f67f8@95a7.org
+UID:d3aba3d6-b4e5-44c6-963d-9d799cfb2cf7@d3ab.org
 END:VEVENT
 END:VCALENDAR
