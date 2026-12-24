@@ -3,31 +3,38 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Jubilee disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
-DTEND:20261225T235900Z
-DTSTART:20261225T013000Z
-SUMMARY:Jubilee: Planned Closure
-UID:1a4793dd-2231-47c9-90d9-99512fd8234b@1a47.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270218T115900Z
-DTSTART:20270217T120000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270224T115900Z
+DTSTART:20270223T120000Z
 SUMMARY:Jubilee: Special Service
-UID:38df7453-3673-4b5a-bf97-3108fe4e4ee4@38df.org
+UID:e3916f08-3d0c-4f78-90f1-fc11cdcd81ef@e391.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T01:00:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nJUBILEE LINE: Saturday 13\, from 0100\, and all day Sunday 14 February\, no service between Waterloo and Stanmore. Replacement buses operate between Stonebridge Park and Stanmore via Wembley Park and between Finchley Road and Wembley Park
 DTEND:20270215T012900Z
 DTSTART:20270213T010000Z
 SUMMARY:Jubilee: Part Closure
-UID:fc588a0e-7d79-417b-8ab5-2eb096bb2cdf@fc58.org
+UID:d131bade-4e45-4a36-bbdb-b25178f8cbd9@d131.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270224T115900Z
-DTSTART:20270223T120000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-24T20:44:58&endDate=2026-12-25T01:29:00">Disruption map.</a>\n\nJubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses\, Mildmay line\, DLR\, Elizabeth line\, C2C\, Southeastern and Thameslink via any reasonable route. 
+DTEND:20261225T012900Z
+DTSTART:20261224T204458Z
+SUMMARY:Jubilee: Severe Delays
+UID:ec412cf8-9f3c-431e-897a-9f71aacfdd8d@ec41.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270218T115900Z
+DTSTART:20270217T120000Z
 SUMMARY:Jubilee: Special Service
-UID:40ac340c-3c60-404b-bec5-131eb904955b@40ac.org
+UID:840874a6-8a21-4a2d-9f19-3f1751b707e2@8408.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
+DTEND:20261225T235900Z
+DTSTART:20261225T013000Z
+SUMMARY:Jubilee: Planned Closure
+UID:28c7a36b-0b5d-4002-8398-c55ed61cdc5e@28c7.org
 END:VEVENT
 END:VCALENDAR
