@@ -3,45 +3,45 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Liberty line disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-27T04:30:00">Disruption map.</a>\n\nLIBERTY LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 December\, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable.
-DTEND:20261227T043000Z
-DTSTART:20261225T013000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nLIBERTY LINE: Sunday 31 January\, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.
+DTEND:20270201T012900Z
+DTSTART:20270131T043000Z
 SUMMARY:Liberty line: Planned Closure
-UID:e979e866-ce39-4381-87e7-0822732d0b93@e979.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nLIBERTY LINE: Saturday 9 and Sunday 10 January\, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.
-DTEND:20270111T012900Z
-DTSTART:20270109T043000Z
-SUMMARY:Liberty line: Planned Closure
-UID:295855b4-0814-4b58-a873-445cf370bba4@2958.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nLIBERTY LINE: Saturday 16 and Sunday 17 January\, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.
-DTEND:20270118T012900Z
-DTSTART:20270116T043000Z
-SUMMARY:Liberty line: Planned Closure
-UID:e8f78343-23b0-4a57-866d-ae84109f42d3@e8f7.org
+UID:c2f289f0-5cfa-448b-a1a7-ca4036efa45f@c2f2.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-24T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nLIBERTY LINE: Sunday 24 January\, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.
 DTEND:20270125T012900Z
 DTSTART:20270124T043000Z
 SUMMARY:Liberty line: Planned Closure
-UID:0293ffb1-875c-4654-9e27-8045b92d1217@0293.org
+UID:8fef210b-c50c-4bbf-93e7-57bf0ead2934@8fef.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-31T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nLIBERTY LINE: Sunday 31 January\, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.
-DTEND:20270201T012900Z
-DTSTART:20270131T043000Z
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-09T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nLIBERTY LINE: Saturday 9 and Sunday 10 January\, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.
+DTEND:20270111T012900Z
+DTSTART:20270109T043000Z
 SUMMARY:Liberty line: Planned Closure
-UID:21d1f865-0bb7-4df3-8c67-1b80056e8b57@21d1.org
+UID:4ea231a9-13ce-4d23-908f-cc74c40b1a0b@4ea2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-27T04:30:00">Disruption map.</a>\n\nLIBERTY LINE: Christmas Day\, 25 December\, and Boxing Day\, 26 December\, no service on the line. Services resume on Sunday 27 December to a revised Sunday timetable.
+DTEND:20261227T043000Z
+DTSTART:20261225T013000Z
+SUMMARY:Liberty line: Planned Closure
+UID:6390ecf5-74e0-4ec9-83fc-7c93b1ff1542@6390.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nLIBERTY LINE: Saturday 16 and Sunday 17 January\, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.
+DTEND:20270118T012900Z
+DTSTART:20270116T043000Z
+SUMMARY:Liberty line: Planned Closure
+UID:8b056a72-3ae0-4b4b-bc32-dbc9602344b1@8b05.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T04:30:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nLIBERTY LINE: Sunday 14 February\, no service between Romford and Upminster. Use local London Buses services 165 248 and 370 instead.
 DTEND:20270215T012900Z
 DTSTART:20270214T043000Z
 SUMMARY:Liberty line: Planned Closure
-UID:ec57b6f9-5cfa-416c-b592-eac7af31f0be@ec57.org
+UID:6afcb976-90e7-41f7-af22-8b94f6776bd3@6afc.org
 END:VEVENT
 END:VCALENDAR

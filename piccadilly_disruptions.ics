@@ -3,80 +3,73 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Piccadilly disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-25T01:30:00&endDate=2026-12-25T23:59:00">Disruption map.</a>\n\nLONDON UNDERGROUND: Christmas Day\, 25 December\, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.
-DTEND:20261225T235900Z
-DTSTART:20261225T013000Z
-SUMMARY:Piccadilly: Planned Closure
-UID:91b00ecc-7511-43c2-bf84-ccc347ca616f@91b0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-27T01:00:00&endDate=2027-02-27T05:30:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 27 February\, between 0100 and 0530\, no Night Tube service between Hammersmith and Heathrow (all terminals). Replacement bus services operate.
-DTEND:20270227T053000Z
-DTSTART:20270227T010000Z
-SUMMARY:Piccadilly: Part Closure
-UID:25640eab-9578-4d07-8605-863f023041e8@2564.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270218T115900Z
-DTSTART:20270217T120000Z
-SUMMARY:Piccadilly: Special Service
-UID:69e94977-0a94-4922-b21c-0302149d0f32@69e9.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 30 January\, from 0430\, and all day Sunday 31 January\, including Saturday Night Tube\, no service between Cockfosters and Heathrow. Trains continue to operate during the day between Acton Town and Rayners Lane. Use ELIZABETH LINE services between Central London and Heathrow. Replacement buses operate.
-DTEND:20270201T012900Z
-DTSTART:20270130T043000Z
-SUMMARY:Piccadilly: Part Closure
-UID:3acac04a-8bd9-4783-bd99-de670add6e28@3aca.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-27T04:30:00&endDate=2027-03-01T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 27 and Sunday 28 February\, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead.
 DTEND:20270301T012900Z
 DTSTART:20270227T043000Z
 SUMMARY:Piccadilly: Part Closure
-UID:47780bf0-4006-43a4-9b3c-cdab9c869c0d@4778.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270224T115900Z
-DTSTART:20270223T120000Z
-SUMMARY:Piccadilly: Special Service
-UID:953fad57-c8b5-49aa-b9d1-92301f9107bb@953f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2027-01-04T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Boxing Day\, 26 December to Sunday 3 January\, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead.
-DTEND:20270104T012900Z
-DTSTART:20261226T043000Z
-SUMMARY:Piccadilly: Part Closure
-UID:6f2e4f40-504f-4ec8-9a35-d1b53584797d@6f2e.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 30 and Sunday 31 January\, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead.
-DTEND:20270201T012900Z
-DTSTART:20270130T043000Z
-SUMMARY:Piccadilly: Part Closure
-UID:7ba781b4-3ec6-4c97-9968-b365a1297244@7ba7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-27T05:30:00&endDate=2027-03-01T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 27 February\, from 0530\, and all day Sunday 28 February\, including Saturday Night Tube\, no service between Acton Town and Heathrow (all terminals). Use ELIZABETH LINE services between Central London and Heathrow. Replacement bus services operate.
-DTEND:20270301T012900Z
-DTSTART:20270227T053000Z
-SUMMARY:Piccadilly: Part Closure
-UID:ad46a251-7b9e-4d3b-bb7c-cd1fe6ca7d07@ad46.org
+UID:60703ed9-36ea-405e-9add-282ecc0a35b8@6070.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 16 and Sunday 17 January\, no service between Acton Town and Uxbridge. There will also be no METROPOLITAN LINE service between Harrow-on-the-Hill and Uxbridge. Replacement buses operate.
 DTEND:20270118T012900Z
 DTSTART:20270116T043000Z
 SUMMARY:Piccadilly: Part Closure
-UID:2cbbc0b5-51db-41c6-b48a-77daf78a0e7f@2cbb.org
+UID:862ae144-ea5a-48cb-8532-5c2b49db175c@862a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 30 January\, from 0430\, and all day Sunday 31 January\, including Saturday Night Tube\, no service between Cockfosters and Heathrow. Trains continue to operate during the day between Acton Town and Rayners Lane. Use ELIZABETH LINE services between Central London and Heathrow. Replacement buses operate.
+DTEND:20270201T012900Z
+DTSTART:20270130T043000Z
+SUMMARY:Piccadilly: Part Closure
+UID:063a3978-72f5-4a46-8ddc-f7e5164a5bfd@063a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-30T04:30:00&endDate=2027-02-01T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 30 and Sunday 31 January\, no service between Rayners Lane and Uxbridge. Please use METROPOLITAN LINE services instead.
+DTEND:20270201T012900Z
+DTSTART:20270130T043000Z
+SUMMARY:Piccadilly: Part Closure
+UID:6a6e41ab-9a86-4a79-aab1-7d6f499d51ac@6a6e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-27T01:00:00&endDate=2027-02-27T05:30:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 27 February\, between 0100 and 0530\, no Night Tube service between Hammersmith and Heathrow (all terminals). Replacement bus services operate.
+DTEND:20270227T053000Z
+DTSTART:20270227T010000Z
+SUMMARY:Piccadilly: Part Closure
+UID:18ac4e83-41ce-4b86-be7f-e8403f34ea5e@18ac.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-26T04:30:00&endDate=2027-01-04T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Boxing Day\, 26 December to Sunday 3 January\, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.
+DTEND:20270104T012900Z
+DTSTART:20261226T043000Z
+SUMMARY:Piccadilly: Part Closure
+UID:ed4340f6-73f2-4093-89d4-3f2989fd7ad1@ed43.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-27T05:30:00&endDate=2027-03-01T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Saturday 27 February\, from 0530\, and all day Sunday 28 February\, including Saturday Night Tube\, no service between Acton Town and Heathrow (all terminals). Use ELIZABETH LINE services between Central London and Heathrow. Replacement bus services operate.
+DTEND:20270301T012900Z
+DTSTART:20270227T053000Z
+SUMMARY:Piccadilly: Part Closure
+UID:6fbf499f-eedd-4dab-bdc5-b2782764651d@6fbf.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-15T04:30:00&endDate=2027-02-17T01:29:00">Disruption map.</a>\n\nPICCADILLY LINE: Monday 15\, Tuesday 16 and Wednesday 17 February\, no service between Cockfosters and Heathrow (all terminals). Trains continue to operate between Acton Town and Uxbridge. Use ELIZABETH LINE services between Central London and Heathrow (all terminals). Replacement buses operate.
 DTEND:20270217T012900Z
 DTSTART:20270215T043000Z
 SUMMARY:Piccadilly: Part Closure
-UID:cafd2224-323b-4b32-9a11-afd19720f5dd@cafd.org
+UID:8b25edfd-f15f-4ed6-9721-29790101513a@8b25.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270218T115900Z
+DTSTART:20270217T120000Z
+SUMMARY:Piccadilly: Special Service
+UID:67d10eb7-7fc5-4cfe-be73-bd2c38682b34@67d1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270224T115900Z
+DTSTART:20270223T120000Z
+SUMMARY:Piccadilly: Special Service
+UID:fa1398aa-83f8-46b2-82da-c675b65c7c5a@fa13.org
 END:VEVENT
 END:VCALENDAR
