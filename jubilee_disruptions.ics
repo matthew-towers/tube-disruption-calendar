@@ -3,24 +3,24 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Jubilee disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270218T115900Z
-DTSTART:20270217T120000Z
-SUMMARY:Jubilee: Special Service
-UID:f3e5b6f1-e0c1-464c-a1b9-6793fff1404a@f3e5.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T01:00:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nJUBILEE LINE: Saturday 13\, from 0100\, and all day Sunday 14 February\, no service between Waterloo and Stanmore. Replacement buses operate between Stonebridge Park and Stanmore via Wembley Park and between Finchley Road and Wembley Park
 DTEND:20270215T012900Z
 DTSTART:20270213T010000Z
 SUMMARY:Jubilee: Part Closure
-UID:f11b6780-6b85-46e4-8027-7c9f6b1836b3@f11b.org
+UID:3a7147c7-45a2-40ba-8419-f70d113495fd@3a71.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270218T115900Z
+DTSTART:20270217T120000Z
+SUMMARY:Jubilee: Special Service
+UID:c4a68ace-2171-4311-8cc4-65f8462bc9e4@c4a6.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270224T115900Z
 DTSTART:20270223T120000Z
 SUMMARY:Jubilee: Special Service
-UID:cb9d8415-ae68-4809-b4ab-4250df3857af@cb9d.org
+UID:957a36bc-66aa-42d6-b909-5fa9bca00061@957a.org
 END:VEVENT
 END:VCALENDAR
