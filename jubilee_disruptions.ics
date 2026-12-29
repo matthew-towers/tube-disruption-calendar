@@ -3,24 +3,38 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Jubilee disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T01:00:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nJUBILEE LINE: Saturday 13\, from 0100\, and all day Sunday 14 February\, no service between Waterloo and Stanmore. Replacement buses operate between Stonebridge Park and Stanmore via Wembley Park and between Finchley Road and Wembley Park
-DTEND:20270215T012900Z
-DTSTART:20270213T010000Z
-SUMMARY:Jubilee: Part Closure
-UID:3a7147c7-45a2-40ba-8419-f70d113495fd@3a71.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270218T115900Z
 DTSTART:20270217T120000Z
 SUMMARY:Jubilee: Special Service
-UID:c4a68ace-2171-4311-8cc4-65f8462bc9e4@c4a6.org
+UID:b2577b31-9b2b-4221-83a2-57889cac4fba@b257.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T01:00:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nJUBILEE LINE: Saturday 13\, from 0100\, and all day Sunday 14 February\, no service between Waterloo and Stanmore. Replacement buses operate between Stonebridge Park and Stanmore via Wembley Park and between Finchley Road and Wembley Park
+DTEND:20270215T012900Z
+DTSTART:20270213T010000Z
+SUMMARY:Jubilee: Part Closure
+UID:d73d244a-4494-4f15-a9f3-97edc91f80c0@d73d.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270224T115900Z
 DTSTART:20270223T120000Z
 SUMMARY:Jubilee: Special Service
-UID:957a36bc-66aa-42d6-b909-5fa9bca00061@957a.org
+UID:0f7ad69b-dbf0-4a32-b658-e23c3e90a594@0f7a.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-29T12:00:36&endDate=2026-12-29T15:43:41">Disruption map.</a>\n\nJubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses\, Elizabeth line\, Mildmay line\, DLR\, C2C\, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.  
+DTEND:20261229T154341Z
+DTSTART:20261229T120036Z
+SUMMARY:Jubilee: Part Suspended
+UID:87a2f1c8-8c49-48ed-b626-17df8655a4e8@87a2.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-29T12:00:36&endDate=2026-12-30T01:29:00">Disruption map.</a>\n\nJubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses\, Elizabeth line\, Mildmay line\, DLR\, C2C\, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.  
+DTEND:20261230T012900Z
+DTSTART:20261229T120036Z
+SUMMARY:Jubilee: Severe Delays
+UID:aab14a70-e86c-4671-a86d-0fad4fc7a52f@aab1.org
 END:VEVENT
 END:VCALENDAR
