@@ -3,31 +3,31 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:DLR disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Saturday 6 and Sunday 7 February\, no service between Custom House and Beckton.
-DTEND:20270208T012900Z
-DTSTART:20270206T043000Z
-SUMMARY:DLR: Part Closure
-UID:e14dd784-7056-4fe7-85ce-dcef4b71c5e0@e14d.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-24T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Sunday 24 January\, no service between Shadwell and Tower Gateway.
 DTEND:20270125T012900Z
 DTSTART:20270124T043000Z
 SUMMARY:DLR: Part Closure
-UID:373b7ed9-9849-4ae9-9d1c-6aa7e0d23d9b@373b.org
+UID:9d3e294d-15f2-4a6d-b748-30cc2f914e4b@9d3e.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Saturday 6 and Sunday 7 February\, no service between Custom House and Beckton.
+DTEND:20270208T012900Z
+DTSTART:20270206T043000Z
+SUMMARY:DLR: Part Closure
+UID:bcd135cc-be2d-4869-8123-5fd8bba2bd99@bcd1.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-28T04:30:00&endDate=2027-03-01T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Sunday 28 February\, no service between Shadwell and Tower Gateway.
 DTEND:20270301T012900Z
 DTSTART:20270228T043000Z
 SUMMARY:DLR: Part Closure
-UID:cbcec73b-b6e5-4be3-bc74-f5a739991775@cbce.org
+UID:488f7c85-0d86-49df-a56d-778936903f20@488f.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-17T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nDOCKLANDS LIGHT RAILWAY: Sunday 17 January\, no service between West India Quay\, Poplar and Stratford. Use local London Buses services.
 DTEND:20270118T012900Z
 DTSTART:20270117T043000Z
 SUMMARY:DLR: Part Closure
-UID:5799b1e4-2ede-4bba-b641-5c3bb8bea99a@5799.org
+UID:bf138f53-d4e3-4624-9c1c-9326518e3557@bf13.org
 END:VEVENT
 END:VCALENDAR
