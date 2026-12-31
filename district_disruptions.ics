@@ -3,59 +3,59 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:District disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Saturday 6 and Sunday 7 February\, no service between Earls Court and Whitechapel.
-DTEND:20270208T012900Z
-DTSTART:20270206T043000Z
-SUMMARY:District: Part Closure
-UID:b253b455-101f-49e0-8012-5d660b1c3ed3@b253.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270224T115900Z
-DTSTART:20270223T120000Z
-SUMMARY:District: Special Service
-UID:a588f8f3-466c-4053-8dad-b138eaa47fa5@a588.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Sunday 10 January\, no westbound service from Upney to East Ham\, and no eastbound service from East Ham to Barking. There will also be no HAMMERSMITH & CITY LINE services between Moorgate and Barking. c2c services operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham\, Barking and Upney.
-DTEND:20270111T012900Z
-DTSTART:20270110T043000Z
-SUMMARY:District: Part Closure
-UID:89187145-a1a3-4473-a5ae-276c24484755@8918.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-14T04:30:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Sunday 14 February\, no westbound service from Upney to East Ham\, and no eastbound service from East Ham to Barking. There will also be no HAMMERSMITH & CITY LINE services between Moorgate and Barking. c2c services operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham\, Barking and Upney.
 DTEND:20270215T012900Z
 DTSTART:20270214T043000Z
 SUMMARY:District: Part Closure
-UID:fdc768bc-259e-4fff-bde3-1f9cc28e0b71@fdc7.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-23T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Saturday 23 and Sunday 24 January\, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between South Acton and Richmond on Saturday\, and between Willesden Junction and Richmond on Sunday. Replacement bus service R operates between Acton Central (The Vale) and Richmond via South Acton (Acton Lane)\, Turnham Green Station\, Chiswick Park (Chiswick High Road)\, Gunnersbury and Kew Gardens (Royal Botanic Gardens). Buses operate to/from Willesden Junction on Sunday.
-DTEND:20270125T012900Z
-DTSTART:20270123T043000Z
-SUMMARY:District: Part Closure
-UID:57549d17-2bd9-4200-9951-03af169c9caa@5754.org
+UID:1fcd00ac-1fe2-4a37-9fb3-6bd564bbfbd7@1fcd.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Saturday 6 and Sunday 7 February\, no service between Parsons Green and Wimbledon. Replacement bus service DL5 operates between Fulham Broadway and Wimbledon via Parsons Green (Fulham Road)\, Putney Bridge\, Putney (South Western Railway\, towards Wimbledon)\, East Putney (Putney Bridge Road towards Earls Court\, Upper Richmond Road towards Wimbledon)\, Southfields (Merton Road) and Wimbledon Park (Durnsford Road)
 DTEND:20270208T012900Z
 DTSTART:20270206T043000Z
 SUMMARY:District: Part Closure
-UID:780e4f1c-9e0f-4144-9d01-47119f00903f@780e.org
+UID:6dbc251b-10e0-442f-bc1e-ffbd10ef574f@6dbc.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-23T04:30:00&endDate=2027-01-25T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Saturday 23 and Sunday 24 January\, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between South Acton and Richmond on Saturday\, and between Willesden Junction and Richmond on Sunday. Replacement bus service R operates between Acton Central (The Vale) and Richmond via South Acton (Acton Lane)\, Turnham Green Station\, Chiswick Park (Chiswick High Road)\, Gunnersbury and Kew Gardens (Royal Botanic Gardens). Buses operate to/from Willesden Junction on Sunday.
+DTEND:20270125T012900Z
+DTSTART:20270123T043000Z
+SUMMARY:District: Part Closure
+UID:b3ef46b8-17aa-42b3-80c9-2a74a0bcf083@b3ef.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-10T04:30:00&endDate=2027-01-11T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Sunday 10 January\, no westbound service from Upney to East Ham\, and no eastbound service from East Ham to Barking. There will also be no HAMMERSMITH & CITY LINE services between Moorgate and Barking. c2c services operate between Fenchurch Street\, Limehouse\, West Ham\, Barking and Upminster (no trains to/from Liverpool Street). Replacement bus service DL7 operates between East Ham\, Barking and Upney.
+DTEND:20270111T012900Z
+DTSTART:20270110T043000Z
+SUMMARY:District: Part Closure
+UID:482d0c18-a68b-46d0-9c12-4f84272d7efd@482d.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-06T04:30:00&endDate=2027-02-08T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Saturday 6 and Sunday 7 February\, no service between Earls Court and Whitechapel.
+DTEND:20270208T012900Z
+DTSTART:20270206T043000Z
+SUMMARY:District: Part Closure
+UID:73e91ab2-6ce0-4614-aa5c-2ec92514875c@73e9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270224T115900Z
+DTSTART:20270223T120000Z
+SUMMARY:District: Special Service
+UID:ac018ea7-30a7-473c-af5e-a6b0078b48c3@ac01.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nDISTRICT LINE: Saturday 16 and Sunday 17 January\, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between South Acton and Richmond. Replacement bus service R operates between Willesden Junction and and Richmond via Acton Central (The Vale)\, South Acton (Acton Lane)\, Turnham Green Station\, Chiswick Park (Chiswick High Road)\, Gunnersbury and Kew Gardens (Royal Botanic Gardens).
 DTEND:20270118T012900Z
 DTSTART:20270116T043000Z
 SUMMARY:District: Part Closure
-UID:8850d492-a0e9-4843-a7e2-af30d44355d6@8850.org
+UID:8d08964f-8de9-480b-be34-a70128d3b628@8d08.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270218T115900Z
 DTSTART:20270217T120000Z
 SUMMARY:District: Special Service
-UID:2ee625c2-b048-4b23-8157-7c6a29a5ea44@2ee6.org
+UID:174b7c60-7a2e-4a3f-9b28-fbd24e4c0e8a@174b.org
 END:VEVENT
 END:VCALENDAR

@@ -3,45 +3,52 @@ VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 X-WR-CALNAME:Metropolitan disruption
 BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
-DTEND:20270218T115900Z
-DTSTART:20270217T120000Z
-SUMMARY:Metropolitan: Special Service
-UID:ce2c22f6-e9e8-4e42-8259-0599f5fcfaca@ce2c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-18T04:30:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Thursday 18\, Friday 19\, Saturday 20 and Sunday 21 February\, no service between Harrow-on-the-Hill and Amersham / Chesham / Watford. There will also be no CHILTERN RAILWAYS services between Marylebone and Amersham.
-DTEND:20270222T012900Z
-DTSTART:20270218T043000Z
-SUMMARY:Metropolitan: Part Closure
-UID:3d82e737-ba7c-4f1b-b460-c543b21ebb74@3d82.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-23T12:00:00&endDate=2027-02-24T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Tuesday 23 until 11:59 Wednesday 24 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
 DTEND:20270224T115900Z
 DTSTART:20270223T120000Z
 SUMMARY:Metropolitan: Special Service
-UID:6e0f47e0-fd38-45b0-b3a0-717ce6362444@6e0f.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the-Hill and Uxbridge. There will also be no PICCADILLY LINE service between Acton Town and Uxbridge. Replacement buses operate.
-DTEND:20270118T012900Z
-DTSTART:20270116T043000Z
-SUMMARY:Metropolitan: Part Closure
-UID:437e5616-f27c-4206-8d9f-06f9214e5c17@437e.org
+UID:1f69b22a-b2ff-4c65-a277-e7a4f0201444@1f69.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-13T04:30:00&endDate=2027-02-15T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Saturday 13 and Sunday 14 February\, no service between Harrow-on-the-Hill and Aldgate. There is also no JUBILEE LINE service between Waterloo and Stanmore. Use CHILTERN RAILWAYS services between Harrow-on-the-Hill and Marylebone. Replacement buses operate between Stonebridge Park\, Wembley Park\, Preston Road\, Kenton (for Bakerloo and Lioness lines)\, Northwick Park (Hospital) and Harrow-on-the-Hill.
 DTEND:20270215T012900Z
 DTSTART:20270213T043000Z
 SUMMARY:Metropolitan: Part Closure
-UID:4890c7b7-e39a-4923-bb68-4796d3cd45e4@4890.org
+UID:e9e60ea9-da67-4320-85ec-d526582e80e6@e9e6.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-17T12:00:00&endDate=2027-02-18T11:59:00">Disruption map.</a>\n\nTUBE STRIKE: Some London Underground Tube drivers are planning to take strike action from 12:00 Wednesday 17 until 11:59 Thursday 18 February. There is likely to be some disruption across all Underground lines\, but trains are expected to run on most lines.
+DTEND:20270218T115900Z
+DTSTART:20270217T120000Z
+SUMMARY:Metropolitan: Special Service
+UID:1fd8c425-be9b-4490-9fd6-c38f69660bdc@1fd8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-16T04:30:00&endDate=2027-01-18T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Saturday 16 and Sunday 17 January\, no service between Harrow-on-the-Hill and Uxbridge. There will also be no PICCADILLY LINE service between Acton Town and Uxbridge. Replacement buses operate.
+DTEND:20270118T012900Z
+DTSTART:20270116T043000Z
+SUMMARY:Metropolitan: Part Closure
+UID:6a42ca66-9c0b-41fe-8dfa-6640737b5b78@6a42.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-02-18T04:30:00&endDate=2027-02-22T01:29:00">Disruption map.</a>\n\nMETROPOLITAN LINE: Thursday 18\, Friday 19\, Saturday 20 and Sunday 21 February\, no service between Harrow-on-the-Hill and Amersham / Chesham / Watford. There will also be no CHILTERN RAILWAYS services between Marylebone and Amersham.
+DTEND:20270222T012900Z
+DTSTART:20270218T043000Z
+SUMMARY:Metropolitan: Part Closure
+UID:ea014709-10f2-4e6d-bdc9-6c034da75b13@ea01.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2026-12-31T07:26:02&endDate=2027-01-01T01:29:00">Disruption map.</a>\n\nMetropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. 
+DTEND:20270101T012900Z
+DTSTART:20261231T072602Z
+SUMMARY:Metropolitan: Minor Delays
+UID:c588b897-5fe2-4e35-af09-735e84d11518@c588.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:<a href="https://tfl.gov.uk/tube-dlr-overground/status/?Input=&lineIds=&dateTypeSelect=Future%20date&direction=&startDate=2027-01-01T02:00:00&endDate=2027-01-01T09:00:00">Disruption map.</a>\n\nMETROPOLITAN LINE: New Years Day\, 1 January\, between 0200 and 0900\, no service between Baker Street and Aldgate. Use CIRCLE and HAMMERSMITH & CITY LINE services instead.
 DTEND:20270101T090000Z
 DTSTART:20270101T020000Z
 SUMMARY:Metropolitan: Part Closure
-UID:ccf6f4fa-78b9-4d9b-9c73-6a5efa8849c7@ccf6.org
+UID:8bf0ccb2-cbb6-410b-a158-f4e603bf4961@8bf0.org
 END:VEVENT
 END:VCALENDAR
